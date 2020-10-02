@@ -1,6 +1,12 @@
 # Fall 2020
-Readings on *something*. Time / Zoom link
+Readings on Conservation Genetics. 3:30-4:30 Friday
 
-- October 2:* [A Mathematical Model for the Co-Evolution of Obligate Parasites and Their Hosts. CH Mode. 1958.](https://www.jstor.org/stable/2406026?origin=crossref&seq=1#metadata_info_tab_contents) (Matt) and  [When is it coevolution?. DH Janzen. 1980](https://www.jstor.org/stable/2408229?origin=crossref&seq=1#metadata_info_tab_contents) (CJ)
-
-- October 9 
+- October 2: Organizing 
+- October 9: Claire Goodfellow
+- October 16: Savanah
+- October 23: Zach
+- October 30: Shola
+- November 6: Naomi
+- November 13: Gilia
+- November 20:  Lauren
+- December 4: NIH RCR Module
