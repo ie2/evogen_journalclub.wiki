@@ -15,6 +15,10 @@ REVIEW _(OPTIONAL)_: Frankham, R. (2005). Genetics and extinction. Biological co
 
 **October 30: Shola**
 
+DISCUSSION PAPER _(revisit): Romiguier, J., Gayral, P., Ballenghien, M., Bernard, A., Cahais, V., Chenuil, A., Chiari, Y., Dernat, R., Duret, L., Faivre, N., Loire, E., Lourenco, J. M., Nabholz, B., Roux, C., Tsagkogeorga, G., Weber, A. A. T., Weinert, L. A., Belkhir, K., Bierne, N., … Galtier, N. (2014). Comparative population genomics in animals uncovers the determinants of genetic diversity. Nature, 515(7526), 261–263. https://doi.org/10.1038/nature13685
+
+_REVIEW_: Amos, W., Balmford, A. When does conservation genetics matter?. Heredity 87, 257–265 (2001). https://doi.org/10.1046/j.1365-2540.2001.00940.x
+
 **November 6: Naomi**
 
 **November 13: Gilia**
