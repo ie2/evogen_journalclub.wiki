@@ -2,7 +2,8 @@
 Readings on Conservation Genetics. 3:30-4:30 Friday
 
 - October 2: Organizing 
-- October 9: Claire Goodfellow 
+
+**October 9: Claire Goodfellow**
 
 DISCUSSION PAPER: Grossen, C., Guillaume, F., Keller, L. F., & Croll, D. (2020). Purging of highly deleterious mutations through severe bottlenecks in Alpine ibex. Nature communications, 11(1), 1-12.
 
