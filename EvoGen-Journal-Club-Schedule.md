@@ -13,7 +13,7 @@ REVIEW _(OPTIONAL)_: Frankham, R. (2005). Genetics and extinction. Biological co
 
 DISCUSSION PAPER: Baiz, M. D., Tucker, P. K., & Cortés‐Ortiz, L. (2019). Multiple forms of selection shape reproductive isolation in a primate hybrid zone. Molecular ecology, 28(5), 1056-1069.
 
-REVIEW_(OPTIONAL)_: Quilodrán, C. S., Montoya-Burgos, J. I., & Currat, M. (2020). Harmonizing hybridization dissonance in conservation. Communications Biology, 3(1), 1-10.
+REVIEW (OPTIONAL): Quilodrán, C. S., Montoya-Burgos, J. I., & Currat, M. (2020). Harmonizing hybridization dissonance in conservation. Communications Biology, 3(1), 1-10.
 
 **October 23: Zach**
 
