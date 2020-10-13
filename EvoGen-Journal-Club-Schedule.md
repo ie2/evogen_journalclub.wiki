@@ -9,7 +9,11 @@ DISCUSSION PAPER: Grossen, C., Guillaume, F., Keller, L. F., & Croll, D. (2020).
 
 REVIEW _(OPTIONAL)_: Frankham, R. (2005). Genetics and extinction. Biological conservation, 126(2), 131-140. 
 
-**October 16: Savanah**
+**October 16: Savanah Bird**
+
+DISCUSSION PAPER: Baiz, M. D., Tucker, P. K., & Cortés‐Ortiz, L. (2019). Multiple forms of selection shape reproductive isolation in a primate hybrid zone. Molecular ecology, 28(5), 1056-1069.
+
+REVIEW_(OPTIONAL)_: Quilodrán, C. S., Montoya-Burgos, J. I., & Currat, M. (2020). Harmonizing hybridization dissonance in conservation. Communications Biology, 3(1), 1-10.
 
 **October 23: Zach**
 
