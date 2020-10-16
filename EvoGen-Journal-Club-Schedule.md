@@ -19,7 +19,7 @@ REVIEW (OPTIONAL): Quilodrán, C. S., Montoya-Burgos, J. I., & Currat, M. (2020)
 
 **October 30: Shola**
 
-DISCUSSION PAPER _(revisit): Romiguier, J., Gayral, P., Ballenghien, M., Bernard, A., Cahais, V., Chenuil, A., Chiari, Y., Dernat, R., Duret, L., Faivre, N., Loire, E., Lourenco, J. M., Nabholz, B., Roux, C., Tsagkogeorga, G., Weber, A. A. T., Weinert, L. A., Belkhir, K., Bierne, N., … Galtier, N. (2014). Comparative population genomics in animals uncovers the determinants of genetic diversity. Nature, 515(7526), 261–263. https://doi.org/10.1038/nature13685
+DISCUSSION PAPER: Uphyrkina, O., & O’Brien, S. J. (2003). Applying molecular genetic tools to the conservation and action plan for the critically endangered Far Eastern leopard (Panthera pardus orientalis). Comptes Rendus - Biologies, 326(SUPPL. 1), 93–97. https://doi.org/10.1016/s1631-0691(03)00044-1
 
 _REVIEW_: Amos, W., Balmford, A. When does conservation genetics matter?. Heredity 87, 257–265 (2001). https://doi.org/10.1046/j.1365-2540.2001.00940.x
 
