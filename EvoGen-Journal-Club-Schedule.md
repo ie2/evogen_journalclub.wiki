@@ -17,6 +17,9 @@ REVIEW (OPTIONAL): Quilodrán, C. S., Montoya-Burgos, J. I., & Currat, M. (2020)
 
 **October 23: Zach**
 
+Discussion Paper" Fitzpatrick, S. W., Bradburd, G. S., Kremer, C. T., Salerno, P. E., Angeloni, L. M., & Funk, W. C. (2020). Genomic and Fitness Consequences of Genetic Rescue in Wild Populations. Current Biology, 30(3), 517-522.e5. https://doi.org/10.1016/j.cub.2019.11.062
+
+_Review_: Frankham, R. (2015), Genetic rescue of small inbred populations: meta‐analysis reveals large and consistent benefits of gene flow. Mol Ecol, 24: 2610-2618. doi:10.1111/mec.13139
 **October 30: Shola**
 
 DISCUSSION PAPER: Uphyrkina, O., & O’Brien, S. J. (2003). Applying molecular genetic tools to the conservation and action plan for the critically endangered Far Eastern leopard (Panthera pardus orientalis). Comptes Rendus - Biologies, 326(SUPPL. 1), 93–97. https://doi.org/10.1016/s1631-0691(03)00044-1
