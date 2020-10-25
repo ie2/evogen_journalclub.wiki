@@ -23,9 +23,9 @@ _Review_: Frankham, R. (2015), Genetic rescue of small inbred populations: meta�
 
 **October 30: Shola**
 
-DISCUSSION PAPER: Uphyrkina, O., & O’Brien, S. J. (2003). Applying molecular genetic tools to the conservation and action plan for the critically endangered Far Eastern leopard (Panthera pardus orientalis). Comptes Rendus - Biologies, 326(SUPPL. 1), 93–97. https://doi.org/10.1016/s1631-0691(03)00044-1
+DISCUSSION PAPER: Yi, X., Donner, D. M., Marquardt, P. E., Palmer, J. M., Jusino, M. A., Frair, J., Lindner, D. L., & Latch, E. K. (2020). Major histocompatibility complex variation is similar in little brown bats before and after white-nose syndrome outbreak. Ecology and Evolution, 10(18), 10031–10043. https://doi.org/10.1002/ece3.6662
 
-_REVIEW_: Amos, W., Balmford, A. When does conservation genetics matter?. Heredity 87, 257–265 (2001). https://doi.org/10.1046/j.1365-2540.2001.00940.x
+REVIEW: Carlson, S. M., Cunningham, C. J., & Westley, P. A. H. (2014). Evolutionary rescue in a changing world. Trends in Ecology and Evolution, 29(9), 521–530. https://doi.org/10.1016/j.tree.2014.06.005
 
 **November 6: Naomi**
 
