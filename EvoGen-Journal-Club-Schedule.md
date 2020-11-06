@@ -28,6 +28,7 @@ DISCUSSION PAPER: Yi, X., Donner, D. M., Marquardt, P. E., Palmer, J. M., Jusino
 REVIEW: Carlson, S. M., Cunningham, C. J., & Westley, P. A. H. (2014). Evolutionary rescue in a changing world. Trends in Ecology and Evolution, 29(9), 521–530. https://doi.org/10.1016/j.tree.2014.06.005
 
 **November 6: Naomi and Anneliese**
+
 Discussion Paper: Patrik Nosil, Romain Villoutreix, Clarissa F. de Carvalho, Jeffrey L. Feder, Thomas L. Parchman  and Zach Gompert. Ecology shapes epistasis in a genotype–phenotype–fitness map for stick insect colour. https://doi.org/10.1038/s41559-020-01305-y     
 
 **November 13: Gilia**
