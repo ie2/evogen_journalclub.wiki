@@ -35,7 +35,7 @@ Discussion Paper: Patrik Nosil, Romain Villoutreix, Clarissa F. de Carvalho, Jef
 
 **November 20:  Lauren**
 
-Discussion Paper: Narwhal Genome Reveals Long-Term Low Genetic Diversity despite Current Large Abundance Size Science 2019
+Discussion Paper: Narwhal Genome Reveals Long-Term Low Genetic Diversity despite Current Large Abundance Size iScience 2019
 
 
 **December 4: NIH RCR Module**
