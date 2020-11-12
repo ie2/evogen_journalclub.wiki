@@ -33,9 +33,9 @@ Discussion Paper: Patrik Nosil, Romain Villoutreix, Clarissa F. de Carvalho, Jef
 
 **November 13: Gilia**
 
-Ralls, K., Sunnucks, P., Lacy, R. C., & Frankham, R. (2020). Genetic rescue: a critique of the evidence supports maximizing genetic diversity rather than minimizing the introduction of putatively harmful genetic variation. Biological Conservation, 251, 108784. https://doi.org/10.1016/j.biocon.2020.108784
-
 Kyriazis, C. C., Wayne, R. K., & Lohmueller, K. E. (2020). Strongly deleterious mutations are a primary determinant of extinction risk due to inbreeding depression. bioRxiv, 678524. https://www.biorxiv.org/content/10.1101/678524v2.full
+
+Ralls, K., Sunnucks, P., Lacy, R. C., & Frankham, R. (2020). Genetic rescue: a critique of the evidence supports maximizing genetic diversity rather than minimizing the introduction of putatively harmful genetic variation. Biological Conservation, 251, 108784. https://doi.org/10.1016/j.biocon.2020.108784
 
 **November 20:  Lauren**
 
