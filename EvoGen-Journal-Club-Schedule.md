@@ -43,3 +43,16 @@ Discussion Paper: Narwhal Genome Reveals Long-Term Low Genetic Diversity despite
 
 
 **December 4: NIH RCR Module**
+
+# Winter 2021
+Readings on determinants of genetic diversity. 3:30-4:30 on Fridays.
+
+**January 8: Organizational meeting**
+
+**January 15: Andy**
+
+**January 22: Gilia**
+
+**January 29: Sabrina**
+
+Allaby RG, Ware RL, Kistler L. A re-evaluation of the domestication bottleneck from archaeogenomic evidence. Evol Appl. 2019;12:29–37. https://doi.org/10.1111/eva.1268 
