@@ -52,11 +52,11 @@ Readings on determinants of genetic diversity. 3:30-4:30 on Fridays.
 **January 15: Andy**
 
 Lewontin, R. C. (1974). The genetic basis of evolutionary change. New York: Columbia University Press.
-***Chapter 5 pg. ***
+_Part 1: Chapter 5 pgs_
 
 **January 22: Gilia**
 Lewontin, R. C. (1974). The genetic basis of evolutionary change. New York: Columbia University Press.
-***Chapter 5 pg. ***
+_Part 2: Chapter 5 pgs_
 
 **January 29: Sabrina**
 Allaby RG, Ware RL, Kistler L. A re-evaluation of the domestication bottleneck from archaeogenomic evidence. Evol Appl. 2019;12:29–37. https://doi.org/10.1111/eva.1268 
