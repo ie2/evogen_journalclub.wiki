@@ -62,6 +62,8 @@ _Part 2: Chapter 5 pgs_
 Allaby RG, Ware RL, Kistler L. A re-evaluation of the domestication bottleneck from archaeogenomic evidence. Evol Appl. 2019;12:29–37. https://doi.org/10.1111/eva.1268 
 
 **February 5: Hope**
+Masel, J. Cryptic genetic variation is enriched for potential adaptations. Genetics 172, 1985–1991 (2006).
+https://www.genetics.org/content/172/3/1985
 
 **February 12: Savanah**
 
