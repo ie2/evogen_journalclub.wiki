@@ -55,13 +55,16 @@ Lewontin, R. C. (1974). The genetic basis of evolutionary change. New York: Colu
 _Part 1: Chapter 5 pgs_
 
 **January 22: Gilia**
+
 Lewontin, R. C. (1974). The genetic basis of evolutionary change. New York: Columbia University Press.
 _Part 2: Chapter 5 pgs_
 
 **January 29: Sabrina**
+
 Allaby RG, Ware RL, Kistler L. A re-evaluation of the domestication bottleneck from archaeogenomic evidence. Evol Appl. 2019;12:29–37. https://doi.org/10.1111/eva.1268 
 
 **February 5: Hope**
+
 Masel, J. Cryptic genetic variation is enriched for potential adaptations. Genetics 172, 1985–1991 (2006).
 https://www.genetics.org/content/172/3/1985
 
