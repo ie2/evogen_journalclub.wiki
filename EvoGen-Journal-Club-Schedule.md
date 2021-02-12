@@ -69,5 +69,7 @@ Masel, J. Cryptic genetic variation is enriched for potential adaptations. Genet
 https://www.genetics.org/content/172/3/1985
 
 **February 12: Savanah**
+Marsden, C. D. et al (2016). Bottlenecks and selective sweeps during domestication have increased deleterious genetic variation in dogs. Proceedings of the National Academy of Sciences, 113(1), 152-157.
+https://www.pnas.org/content/113/1/152.short
 
 **February 19: LyAndra**
