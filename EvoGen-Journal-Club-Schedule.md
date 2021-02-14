@@ -82,6 +82,6 @@ doi:10.1101/580175
 
 **February 26: Shannon**
 
-**March 5: **
+**March 5:**
 
-**March 12: **
+**March 12:**
