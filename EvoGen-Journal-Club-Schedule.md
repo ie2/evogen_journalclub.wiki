@@ -78,4 +78,10 @@ https://www.pnas.org/content/113/1/152.short
 
 Storz, J. F. et al. The role of mutation bias in adaptive molecular evolution: Insights from convergent changes in protein function. bioRxiv (2019) 
 
-doi:10.1101/580175.
+doi:10.1101/580175
+
+**February 26: Shannon**
+
+**March 5: **
+
+**March 12: **
