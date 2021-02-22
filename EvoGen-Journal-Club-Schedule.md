@@ -81,6 +81,9 @@ Storz, J. F. et al. The role of mutation bias in adaptive molecular evolution: I
 doi:10.1101/580175
 
 **February 26: Shannon**
+Teixeira, J. C. & Huber, C. D. Dismantling a dogma: The inflated significance of neutral genetic diversity in conservation genetics. arXiv 118, 1–10 (2020)
+
+https://www.pnas.org/content/pnas/118/10/e2015096118.full.pdf
 
 **March 5:**
 
