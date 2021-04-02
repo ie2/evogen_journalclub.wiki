@@ -99,21 +99,30 @@ Zoom: https://uoregon.zoom.us/j/91467161735?pwd=TUpoQnVsSno5aGRCcjVlS3huQ0lBZz09
 
 **April 2th:**
 Discussion Paper:
+
 **April 9th:**
 Discussion Paper:
+
 **April 16th:**
 Discussion Paper:
+
 **April 23rd:**
 Discussion Paper:
+
 **April 30th:**
 Discussion Paper:
+
 **May 7th:**
 Discussion Paper:
+
 **May 14th:**
 Discussion Paper:
+
 **May 21st:**
 Discussion Paper:
+
 **May 28th:**
 Discussion Paper:
+
 **June 4th:**
 Discussion Paper:
