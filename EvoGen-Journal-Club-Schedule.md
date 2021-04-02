@@ -45,7 +45,7 @@ Discussion Paper: Narwhal Genome Reveals Long-Term Low Genetic Diversity despite
 **December 4: NIH RCR Module**
 
 # Winter 2021
-Readings on determinants of genetic diversity. 3:30-4:30 on Fridays.
+Discussion Paper:Readings on determinants of genetic diversity. 3:30-4:30 on Fridays.
 
 **January 8: Organizational meeting**
 
@@ -61,31 +61,59 @@ _Part 2: Chapter 5 pgs_
 
 **January 29: Sabrina**
 
-Allaby RG, Ware RL, Kistler L. A re-evaluation of the domestication bottleneck from archaeogenomic evidence. Evol Appl. 2019;12:29–37. https://doi.org/10.1111/eva.1268 
+Discussion Paper: Allaby RG, Ware RL, Kistler L. A re-evaluation of the domestication bottleneck from archaeogenomic evidence. Evol Appl. 2019;12:29–37. https://doi.org/10.1111/eva.1268 
 
 **February 5: Hope**
 
-Masel, J. Cryptic genetic variation is enriched for potential adaptations. Genetics 172, 1985–1991 (2006).
+Discussion Paper: Masel, J. Cryptic genetic variation is enriched for potential adaptations. Genetics 172, 1985–1991 (2006).
 https://www.genetics.org/content/172/3/1985
 
 **February 12: Savanah**
 
-Marsden, C. D. et al (2016). Bottlenecks and selective sweeps during domestication have increased deleterious genetic variation in dogs. Proceedings of the National Academy of Sciences, 113(1), 152-157.
+Discussion Paper: Marsden, C. D. et al (2016). Bottlenecks and selective sweeps during domestication have increased deleterious genetic variation in dogs. Proceedings of the National Academy of Sciences, 113(1), 152-157.
 
 https://www.pnas.org/content/113/1/152.short
 
 **February 19: LyAndra**
 
-Storz, J. F. et al. The role of mutation bias in adaptive molecular evolution: Insights from convergent changes in protein function. bioRxiv (2019) 
+Discussion Paper: Storz, J. F. et al. The role of mutation bias in adaptive molecular evolution: Insights from convergent changes in protein function. bioRxiv (2019) 
 
 doi:10.1101/580175
 
 **February 26: Shannon**
 
-Teixeira, J. C. & Huber, C. D. Dismantling a dogma: The inflated significance of neutral genetic diversity in conservation genetics. arXiv 118, 1–10 (2020)
+Discussion Paper: Teixeira, J. C. & Huber, C. D. Dismantling a dogma: The inflated significance of neutral genetic diversity in conservation genetics. arXiv 118, 1–10 (2020)
 
 https://www.pnas.org/content/pnas/118/10/e2015096118.full.pdf
 
-**March 5:**
+**March 5: CANCELLED**
 
-**March 12:**
+**March 12: **
+
+**March 19th: CANCELLED**
+
+# Spring 2021
+Readings on determinants of genetic diversity II. 3:30-4:30 on Fridays.
+
+Zoom: https://uoregon.zoom.us/j/91467161735?pwd=TUpoQnVsSno5aGRCcjVlS3huQ0lBZz09
+
+**April 2th:**
+Discussion Paper:
+**April 9th:**
+Discussion Paper:
+**April 16th:**
+Discussion Paper:
+**April 23rd:**
+Discussion Paper:
+**April 30th:**
+Discussion Paper:
+**May 7th:**
+Discussion Paper:
+**May 14th:**
+Discussion Paper:
+**May 21st:**
+Discussion Paper:
+**May 28th:**
+Discussion Paper:
+**June 4th:**
+Discussion Paper:
