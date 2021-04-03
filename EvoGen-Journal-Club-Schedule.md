@@ -106,7 +106,7 @@ Discussion Paper:
 **April 16th: Sabrina M.**
 Discussion Paper:
 
-**April 23rd: Shola A. **
+**April 23rd: Shola A.**
 Discussion Paper:
 
 **April 30th:**
