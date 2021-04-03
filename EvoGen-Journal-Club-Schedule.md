@@ -97,16 +97,16 @@ Readings on determinants of genetic diversity II. 3:30-4:30 on Fridays.
 
 Zoom: https://uoregon.zoom.us/j/91467161735?pwd=TUpoQnVsSno5aGRCcjVlS3huQ0lBZz09
 
-**April 2th:**
+**April 2th: Organizational Meeting**
+
+
+**April 9th: Zach S.**
 Discussion Paper:
 
-**April 9th:**
+**April 16th: Sabrina M.**
 Discussion Paper:
 
-**April 16th:**
-Discussion Paper:
-
-**April 23rd:**
+**April 23rd: Shola A. **
 Discussion Paper:
 
 **April 30th:**
