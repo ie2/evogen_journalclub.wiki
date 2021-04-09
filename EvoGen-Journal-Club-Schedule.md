@@ -101,7 +101,9 @@ Zoom: https://uoregon.zoom.us/j/91467161735?pwd=TUpoQnVsSno5aGRCcjVlS3huQ0lBZz09
 
 
 **April 9th: Zach S.**
-Discussion Paper:
+
+*Discussion Paper:* Johnson, M. S. et al. Phenotypic and molecular evolution across 10,000 generations in laboratory budding yeast populations. Elife 10, 1–28 (2021).
+DOI: 10.7554/eLife.63910
 
 **April 16th: Sabrina M.**
 Discussion Paper:
