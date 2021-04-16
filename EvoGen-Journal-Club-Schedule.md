@@ -114,13 +114,13 @@ DOI: 10.7554/eLife.63910
 **April 23rd: Shola A.**
 Discussion Paper:
 
-**April 30th:**
+**April 30th:Hope H.**
 Discussion Paper:
 
-**May 7th:**
+**May 7th: Gillia P.**
 Discussion Paper:
 
-**May 14th:**
+**May 14th:Claire G.**
 Discussion Paper:
 
 **May 21st:**
@@ -129,5 +129,4 @@ Discussion Paper:
 **May 28th:**
 Discussion Paper:
 
-**June 4th:**
-Discussion Paper:
+**June 4th: End of term discussion**
