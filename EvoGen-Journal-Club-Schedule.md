@@ -106,7 +106,10 @@ Zoom: https://uoregon.zoom.us/j/91467161735?pwd=TUpoQnVsSno5aGRCcjVlS3huQ0lBZz09
 DOI: 10.7554/eLife.63910
 
 **April 16th: Sabrina M.**
-Discussion Paper:
+
+*Discussion Paper:* Cooper TF (2007) Recombination Speeds Adaptation by Reducing Competition between Beneficial Mutations in Populations of Escherichia coli. PLOS Biology 5(9): e225. https://doi.org/10.1371/journal.pbio.0050225
+
+*Additional Companion Paper:* de Visser JAGM (2007) Bacterial Solutions to the Problem of Sex. PLOS Biology 5(9): e245. https://doi.org/10.1371/journal.pbio.0050245
 
 **April 23rd: Shola A.**
 Discussion Paper:
