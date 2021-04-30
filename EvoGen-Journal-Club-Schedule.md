@@ -118,7 +118,8 @@ DOI: 10.7554/eLife.63910
 *Review Article:* McLaughlin, R. N. & Malik, H. S. Genetic conflicts: the usual suspects and beyond. J. Exp. Biol. 220, 6–17 (2017).  
 
 **April 30th:Hope H.**
-Discussion Paper: Liu, J. & Robinson-Rechavi, M. Adaptive evolution of animal proteins over development: Support for the Darwin selection opportunity hypothesis of evo-devo. Mol. Biol. Evol. 35, 2862–2872 (2018).
+Discussion Paper: 
+Liu, J. & Robinson-Rechavi, M. Adaptive evolution of animal proteins over development: Support for the Darwin selection opportunity hypothesis of evo-devo. Mol. Biol. Evol. 35, 2862–2872 (2018).
 
 **May 7th: Gillia P.**
 Discussion Paper:
