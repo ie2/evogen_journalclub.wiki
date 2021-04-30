@@ -112,18 +112,21 @@ DOI: 10.7554/eLife.63910
 *Additional Companion Paper:* de Visser JAGM (2007) Bacterial Solutions to the Problem of Sex. PLOS Biology 5(9): e245. https://doi.org/10.1371/journal.pbio.0050245
 
 **April 23rd: Shola A.**
-Discussion Paper:
+
+*Discussion Paper:* Eickbush, M. T., Young, J. M. & Zanders, S. E. Killer meiotic drive and dynamic evolution of the WTF gene family. Mol. Biol. Evol. 36, 1201–1214 (2019).
+
+*Review Article:* McLaughlin, R. N. & Malik, H. S. Genetic conflicts: the usual suspects and beyond. J. Exp. Biol. 220, 6–17 (2017).  
 
 **April 30th:Hope H.**
-Discussion Paper:
+Discussion Paper: Liu, J. & Robinson-Rechavi, M. Adaptive evolution of animal proteins over development: Support for the Darwin selection opportunity hypothesis of evo-devo. Mol. Biol. Evol. 35, 2862–2872 (2018).
 
 **May 7th: Gillia P.**
 Discussion Paper:
 
-**May 14th:Claire G.**
+**May 14th:**
 Discussion Paper:
 
-**May 21st:**
+**May 21st Claire G.:**
 Discussion Paper:
 
 **May 28th:**
