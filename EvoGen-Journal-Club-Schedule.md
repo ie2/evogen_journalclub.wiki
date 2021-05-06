@@ -122,7 +122,7 @@ Discussion Paper:
 Liu, J. & Robinson-Rechavi, M. Adaptive evolution of animal proteins over development: Support for the Darwin selection opportunity hypothesis of evo-devo. Mol. Biol. Evol. 35, 2862–2872 (2018).
 
 **May 7th: Gillia P.**
-Discussion Paper:
+Discussion Paper: Rousselle, M., Simion, P., Tilak, M. K., Figuet, E., Nabholz, B., & Galtier, N. (2020). Is adaptation limited by mutation? A timescale-dependent effect of genetic diversity on the adaptive substitution rate in animals. PLoS genetics, 16(4), e1008668.
 
 **May 14th:**
 Discussion Paper:
