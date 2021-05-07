@@ -124,13 +124,13 @@ Liu, J. & Robinson-Rechavi, M. Adaptive evolution of animal proteins over develo
 **May 7th: Gillia P.**
 Discussion Paper: Rousselle, M., Simion, P., Tilak, M. K., Figuet, E., Nabholz, B., & Galtier, N. (2020). Is adaptation limited by mutation? A timescale-dependent effect of genetic diversity on the adaptive substitution rate in animals. PLoS genetics, 16(4), e1008668.
 
-**May 14th:**
+**May 14th: Shola A.**
 Discussion Paper:
 
-**May 21st Claire G.:**
+**May 21st: Claire G.:**
 Discussion Paper:
 
-**May 28th:**
+**May 28th: Shannon S. **
 Discussion Paper:
 
-**June 4th: End of term discussion**
+**June 4th: End of term discussion & planning for Summer**
