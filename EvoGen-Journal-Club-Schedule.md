@@ -125,12 +125,19 @@ Liu, J. & Robinson-Rechavi, M. Adaptive evolution of animal proteins over develo
 Discussion Paper: Rousselle, M., Simion, P., Tilak, M. K., Figuet, E., Nabholz, B., & Galtier, N. (2020). Is adaptation limited by mutation? A timescale-dependent effect of genetic diversity on the adaptive substitution rate in animals. PLoS genetics, 16(4), e1008668.
 
 **May 14th: Shola A.**
-Discussion Paper:
+Discussion Paper:Cai JJ, Petrov DA. Relaxed purifying selection and possibly high rate of adaptation in primate lineage-specific genes. Genome Biol Evol. 2010 Jul 12;2:393-409. doi: 10.1093/gbe/evq019. PMID: 20624743; PMCID: PMC2997544.
 
 **May 21st: Claire G.:**
-Discussion Paper:
+Discussion Paper: Habrich, AK, Lawrence, ER, Fraser, DJ. Varying genetic imprints of road networks and human density in North American mammal populations. Evol Appl. 2020; 00: 1– 14. https://doi.org/10.1111/eva.13232
 
-**May 28th: Shannon S. **
-Discussion Paper:
+**May 28th: Shannon S.**
+Discussion Paper: Sheldon EL, Schrey A,Andrew SC, Ragsdale A, Griffith SC. 2018Epigenetic and genetic variation among threeseparate introductions of the house sparrow(Passerdomesticus)into Australia.R.Soc.opensci.5:172185.http://dx.doi.org/10.1098/rsos.172185
 
-**June 4th: End of term discussion & planning for Summer**
+**June 4th: Sabrina M.**
+Discussion Paper: Caterpillars evolved from onychophorans by hybridogenesis Donald I. Williamson
+Proceedings of the National Academy of Sciences Nov 2009, 106 (47) 19901-19905; DOI: 10.1073/pnas.0908357106
+
+End of term discussion & planning for Summer**
+
+# Summer 2021 
+Exploring publications in predatory journals 3:30-4:30 Friday at Washburne Park 
