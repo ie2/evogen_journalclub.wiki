@@ -3,13 +3,13 @@ Readings on Conservation Genetics. 3:30-4:30 Friday
 
 **October 2: Organizational Meeting**
 
-**October 9: Claire Goodfellow**
+**October 9: Claire G.**
 
 DISCUSSION PAPER: Grossen, C., Guillaume, F., Keller, L. F., & Croll, D. (2020). Purging of highly deleterious mutations through severe bottlenecks in Alpine ibex. Nature communications, 11(1), 1-12.
 
 REVIEW _(OPTIONAL)_: Frankham, R. (2005). Genetics and extinction. Biological conservation, 126(2), 131-140. 
 
-**October 16: Savanah Bird**
+**October 16: Savanah B.**
 
 DISCUSSION PAPER: Baiz, M. D., Tucker, P. K., & Cortés‐Ortiz, L. (2019). Multiple forms of selection shape reproductive isolation in a primate hybrid zone. Molecular ecology, 28(5), 1056-1069.
 
@@ -146,3 +146,18 @@ End of term discussion & planning for Summer**
 
 # Summer 2021 
 Exploring publications in predatory journals 3:30-4:30 Friday at Washburne Park 
+
+# Fall 2021
+Readings on Genetic Conflict. 4-5PM Friday
+
+**October 1: Organizational Meeting**
+
+**October 8: Self-study/reading**
+
+Suggested paper: Rice, WR. 2013. Nothing in Genetics Makes Sense Except in Light of Genomic Conflict. Annu. Rev. Ecol. Evol. Syst. 44:217-237.  https://www.annualreviews.org/doi/10.1146/annurev-ecolsys-110411-160242 
+
+**October 15: **
+
+**October 22: **
+
+**October 29: Sabrina M.**
