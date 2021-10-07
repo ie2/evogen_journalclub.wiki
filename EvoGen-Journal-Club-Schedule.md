@@ -9,6 +9,7 @@ Zoom link [here](https://uoregon.zoom.us/j/91620160180?pwd=Y0N5YnJoRzlvdnJXSk93U
 Suggested paper: Rice, WR. 2013. Nothing in Genetics Makes Sense Except in Light of Genomic Conflict. Annu. Rev. Ecol. Evol. Syst. 44:217-237.  https://www.annualreviews.org/doi/10.1146/annurev-ecolsys-110411-160242 
 
 **October 15: Shola A.**
+
 *Discussion Paper: Rice, WR. 2013. Nothing in Genetics Makes Sense Except in Light of Genomic Conflict. Annu. Rev. Ecol. Evol. Syst. 44:217-237.  https://www.annualreviews.org/doi/10.1146/annurev-ecolsys-110411-160242* 
 
 **October 22: **
