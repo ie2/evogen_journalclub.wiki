@@ -1,5 +1,6 @@
 # Fall 2021
-Readings on Genetic Conflict. Zoom link [here](https://uoregon.zoom.us/j/91620160180?pwd=Y0N5YnJoRzlvdnJXSk93U0NycExGZz09). 4-5PM Friday.
+Readings on Genetic Conflict. 
+Zoom link [here](https://uoregon.zoom.us/j/91620160180?pwd=Y0N5YnJoRzlvdnJXSk93U0NycExGZz09). 4-5PM Friday.
 
 **October 1: Organizational Meeting**
 
