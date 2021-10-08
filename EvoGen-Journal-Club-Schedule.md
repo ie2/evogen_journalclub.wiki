@@ -19,8 +19,10 @@ Suggested paper: Rice, WR. 2013. Nothing in Genetics Makes Sense Except in Light
 
 **November 5: **
 
-**November 12: **
+**November 12: Hope  **
 
+* Discussion Paper:* Gene conversion generates evolutionary novelty that fuels genetic conflicts 
+https://linkinghub.elsevier.com/retrieve/pii/S0959437X19300474 
 **November 19: **
 
 **November 26: Thanksgiving break**
