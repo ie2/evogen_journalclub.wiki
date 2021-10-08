@@ -19,7 +19,7 @@ Suggested paper: Rice, WR. 2013. Nothing in Genetics Makes Sense Except in Light
 
 **November 5: **
 
-**November 12: Hope H. **
+**November 12: **
 
 **November 19: **
 
