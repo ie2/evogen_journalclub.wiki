@@ -30,7 +30,7 @@ https://linkinghub.elsevier.com/retrieve/pii/S0959437X19300474
 
 No journal club
 
-**December 3: **
+**December 3: Murillo**
 
 
 # Summer 2021 
