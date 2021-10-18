@@ -13,9 +13,11 @@ Suggested paper: Rice, WR. 2013. Nothing in Genetics Makes Sense Except in Light
 *Discussion Paper:* Rice, WR. 2013. Nothing in Genetics Makes Sense Except in Light of Genomic Conflict. Annu. Rev. Ecol. Evol. Syst. 44:217-237.  https://www.annualreviews.org/doi/10.1146/annurev-ecolsys-110411-160242* 
 
 
-**October 22:Michael S. **
+**October 22:Michael S.**
 
 **October 29: Sabrina M.**
+
+*Discussion Paper:* Courret C, Chang C-H, Wei KH-C, Montchamp-Moreau C, Larracuente AM. 2019. _Meiotic drive mechanisms: lessons from Drosophila._ Proc. R. Soc. B 286: 20191430. http://dx.doi.org/10.1098/rspb.2019.1430
 
 **November 5: **
 
