@@ -13,7 +13,11 @@ Suggested paper: Rice, WR. 2013. Nothing in Genetics Makes Sense Except in Light
 *Discussion Paper:* Rice, WR. 2013. Nothing in Genetics Makes Sense Except in Light of Genomic Conflict. Annu. Rev. Ecol. Evol. Syst. 44:217-237.  https://www.annualreviews.org/doi/10.1146/annurev-ecolsys-110411-160242
 
 
-**October 22:Michael S.**
+**October 22:Michael S.** 
+
+*Discussion Paper:* de Oliveira, J.L., Morales, A.C., Stewart, B. et al. Conditional expression explains molecular evolution of social genes in a microbe. Nat Commun 10, 3284 (2019). https://doi.org/10.1038/s41467-019-11237-2
+
+
 
 **October 29: Sabrina M.**
 
