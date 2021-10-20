@@ -27,8 +27,7 @@ Suggested paper: Rice, WR. 2013. Nothing in Genetics Makes Sense Except in Light
 
 **November 12: Hope H.**
 
-*Discussion Paper:* Gene conversion generates evolutionary novelty that fuels genetic conflicts 
-https://linkinghub.elsevier.com/retrieve/pii/S0959437X19300474 
+*Discussion Paper:* Incompatibility between mitochondrial and nuclear genomes during oogenesis results in ovarian failure and embryonic lethality https://journals.biologists.com/dev/article/144/13/2490/48163/Incompatibility-between-mitochondrial-and-nuclear
 
 **November 19:**
 
