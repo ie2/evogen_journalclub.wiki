@@ -25,7 +25,7 @@ Suggested paper: Rice, WR. 2013. Nothing in Genetics Makes Sense Except in Light
 
 **November 5: Rose A.**
 
-*Discussion Paper:* Ting JJ, Woodruff GC, Leung G, Shin NR, Cutter AD, Haag ES. Intense sperm-mediated sexual conflict promotes reproductive isolation in _Caenorhabditis_ nematodes. PLoS Biol. 2014 Jul 29;12(7):e1001915. doi: 10.1371/journal.pbio.1001915. PMID: 25072732; PMCID: PMC4114750.
+*Discussion Paper:* Ting JJ, Woodruff GC, Leung G, Shin NR, Cutter AD, Haag ES. Intense sperm-mediated sexual conflict promotes reproductive isolation in _Caenorhabditis_ nematodes. PLoS Biol. 2014 Jul 29;12(7):e1001915. https://doi.org/10.1371/journal.pbio.1001915
 
 **November 12: Hope H.**
 
