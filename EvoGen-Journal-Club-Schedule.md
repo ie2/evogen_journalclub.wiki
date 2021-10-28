@@ -23,7 +23,9 @@ Suggested paper: Rice, WR. 2013. Nothing in Genetics Makes Sense Except in Light
 
 *Discussion Paper:* Courret C, Chang C-H, Wei KH-C, Montchamp-Moreau C, Larracuente AM. 2019. _Meiotic drive mechanisms: lessons from Drosophila._ Proc. R. Soc. B 286: 20191430. http://dx.doi.org/10.1098/rspb.2019.1430
 
-**November 5:**
+**November 5: Rose A.**
+
+*Discussion Paper:* Ting JJ, Woodruff GC, Leung G, Shin NR, Cutter AD, Haag ES. Intense sperm-mediated sexual conflict promotes reproductive isolation in _Caenorhabditis_ nematodes. PLoS Biol. 2014 Jul 29;12(7):e1001915. doi: 10.1371/journal.pbio.1001915. PMID: 25072732; PMCID: PMC4114750.
 
 **November 12: Hope H.**
 
