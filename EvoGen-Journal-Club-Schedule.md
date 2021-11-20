@@ -32,6 +32,7 @@ Suggested paper: Rice, WR. 2013. Nothing in Genetics Makes Sense Except in Light
 *Discussion Paper:* Incompatibility between mitochondrial and nuclear genomes during oogenesis results in ovarian failure and embryonic lethality https://journals.biologists.com/dev/article/144/13/2490/48163/Incompatibility-between-mitochondrial-and-nuclear
 
 **November 19: LyAndra**
+
 *Discussion Paper:* A mouse speciation gene encodes a meiotic histone H3 Methyltransferase
 https://www.science.org/doi/10.1126/science.1163601
 
@@ -40,6 +41,7 @@ https://www.science.org/doi/10.1126/science.1163601
 No journal club
 
 **December 3: Murillo**
+
 *Discussion Paper:* Adaptive evolution of an essential telomere protein restricts telomeric retrotransposons
 https://elifesciences.org/articles/60987
 
