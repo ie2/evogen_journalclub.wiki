@@ -40,6 +40,8 @@ https://www.science.org/doi/10.1126/science.1163601
 No journal club
 
 **December 3: Murillo**
+*Discussion Paper:* Adaptive evolution of an essential telomere protein restricts telomeric retrotransposons
+https://elifesciences.org/articles/60987
 
 
 # Summer 2021 
