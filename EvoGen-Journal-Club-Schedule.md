@@ -1,3 +1,17 @@
+# Winter 2022 
+Term topic:
+Zoon link [here](https://uoregon.zoom.us/j/91620160180) 4-5pm Friday 
+
+**January 7: Organizational Meeting**
+**January 14: Rose A.**
+**January 21: Shannon S.**
+**January 28: Savanah B.**
+**February 4:**
+**February 11:**
+**February 18:**
+**February 25:**
+
+
 # Fall 2021
 Readings on Genetic Conflict. 
 Zoom link [here](https://uoregon.zoom.us/j/91620160180?pwd=Y0N5YnJoRzlvdnJXSk93U0NycExGZz09). 4-5PM Friday.
