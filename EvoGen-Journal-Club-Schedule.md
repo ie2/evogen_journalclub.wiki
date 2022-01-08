@@ -1,5 +1,6 @@
 # Winter 2022 
 Term topic:
+
 Zoon link [here](https://uoregon.zoom.us/j/91620160180) 4-5pm Friday 
 
 **January 7: Organizational Meeting**
