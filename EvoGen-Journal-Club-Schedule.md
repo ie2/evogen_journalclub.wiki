@@ -7,7 +7,7 @@ Zoon link [here](https://uoregon.zoom.us/j/91620160180) 4-5pm Friday
 
 **January 14: Rose A.**
 
-*Discussion Paper:* Burga A, Ben-David E, Lemus Vergara T, Boocock J, & KRUGLYAK L (2019). Fast genetic mapping of complex traits in _C. elegans_ using millions of individuals in bulk. Nat Commun, 10, 2680. doi:10.1038/s41467-019-10636-9
+*Discussion Paper:* Burga A, Ben-David E, Lemus Vergara T, Boocock J, & KRUGLYAK L (2019). Fast genetic mapping of complex traits in _C. elegans_ using millions of individuals in bulk. Nat Commun, 10, 2680. https://doi:10.1038/s41467-019-10636-9
 
 **January 21: Shannon S.**
 **January 28: Savanah B.**
