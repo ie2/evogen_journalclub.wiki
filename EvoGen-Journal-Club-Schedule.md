@@ -1,7 +1,7 @@
 # Winter 2022 
 Term topic:
 
-Zoon link [here](https://uoregon.zoom.us/j/91620160180) 4-5pm Friday 
+Zoom link [here](https://uoregon.zoom.us/j/91620160180) 4-5pm Friday 
 
 **January 7: Organizational Meeting**
 
@@ -10,11 +10,17 @@ Zoon link [here](https://uoregon.zoom.us/j/91620160180) 4-5pm Friday
 *Discussion Paper:* Burga A, Ben-David E, Lemus Vergara T, Boocock J, & KRUGLYAK L (2019). Fast genetic mapping of complex traits in _C. elegans_ using millions of individuals in bulk. Nat Commun, 10, 2680. https://www.nature.com/articles/s41467-019-10636-9
 
 **January 21: Shannon S.**
+
 **January 28: Savanah B.**
+
 **February 4:**
+
 **February 11:**
+
 **February 18:**
-**February 25:**
+
+**February 25: Sabrina M.**
+
 
 
 # Fall 2021
