@@ -1,17 +1,20 @@
 # Winter 2022 
-Term topic:
+Term topic: Research Related Papers
 
 Zoom link [here](https://uoregon.zoom.us/j/91620160180) 4-5pm Friday 
 
 **January 7: Organizational Meeting**
 
 **January 14: Rose A.**
+
 *Discussion Paper:* Burga A, Ben-David E, Lemus Vergara T, Boocock J, & KRUGLYAK L (2019). Fast genetic mapping of complex traits in _C. elegans_ using millions of individuals in bulk. Nat Commun, 10, 2680. https://www.nature.com/articles/s41467-019-10636-9
 
 **January 21: Shannon S.**
+
 *Discussion Paper:* Sentis A, Bertram R, Dardenne N, et al. Evolution without standing genetic variation: change in transgenerational plastic response under persistent predation pressure. Heredity (Edinb). 2018;121(3):266-281. doi:10.1038/s41437-018-0108-8
 
 **January 28: Savanah B.**
+
 *Discussion Paper:* Campbell-Staton SC, Arnold BJ, Gonçalves D, et al. Ivory poaching and the rapid evolution of tusklessness in African elephants. Science (80- ). 2021;374(6566):483-487. doi:10.1126/science.abe7389
 
 **February 4:**
