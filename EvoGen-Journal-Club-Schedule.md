@@ -20,11 +20,14 @@ Zoom link [here](https://uoregon.zoom.us/j/91620160180) 4-5pm Friday
 **February 4:**
 MEETING CANCELED 
 
-**February 11:**
+**February 11: Planning**
+Topic for the remainder of the journal club will be recent papers related to current research of any graduate student.
 
 **February 18:** Gilia
 
 **February 25: Sabrina M.**
+
+*Discussion Paper:* de Oliveira, D. S., M. T. Rosa, C. Vieira, and E. L. S. Loreto. 2021. Oxidative and radiation stress induces transposable element transcription in Drosophila melanogaster. Journal of Evolutionary Biology 34:628–638. https://pubmed.ncbi.nlm.nih.gov/33484011/
 
 **March 4:**
 
