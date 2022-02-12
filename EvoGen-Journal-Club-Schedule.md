@@ -22,7 +22,7 @@ MEETING CANCELED
 
 **February 11:**
 
-**February 18:**
+**February 18:** Gilia
 
 **February 25: Sabrina M.**
 
