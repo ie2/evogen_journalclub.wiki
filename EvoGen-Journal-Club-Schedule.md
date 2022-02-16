@@ -23,7 +23,9 @@ MEETING CANCELED
 **February 11: Planning**
 Topic for the remainder of the journal club will be recent papers related to current research of any graduate student.
 
-**February 18:** Gilia
+**February 18: Gilia**
+
+*Discussion Paper:* Rougemont, Q., Xuereb, A., Dallaire, X., Moore, J. S., Normandeau, E., Rondeau, E. B., ... & Bernatchez, L. (2021). Long distance migration is a major factor driving local adaptation at continental scale in Coho Salmon. Molecular ecology. https://onlinelibrary.wiley.com/doi/10.1111/mec.16339
 
 **February 25: Sabrina M.**
 
