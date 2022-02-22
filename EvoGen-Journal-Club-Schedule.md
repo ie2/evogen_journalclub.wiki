@@ -31,13 +31,13 @@ Topic for the remainder of the journal club will be recent papers related to cur
 
 *Discussion Paper:* de Oliveira, D. S., M. T. Rosa, C. Vieira, and E. L. S. Loreto. 2021. Oxidative and radiation stress induces transposable element transcription in Drosophila melanogaster. Journal of Evolutionary Biology 34:628–638. https://pubmed.ncbi.nlm.nih.gov/33484011/
 
-**March 4:**
-
-**March 11:** Hope 
+**March 4:** Hope 
 
 *Discussion Paper: Jingjing Wang, Huiyu Sun, Mengmeng Jiang, Jiaqi Li, Peijing Zhang, Haide Chen, Yuqing Mei, Lijiang Fei, Shujing Lai, Xiaoping Han, Xinhui Song, Suhong Xu, Ming Chen, Hongwei Ouyang, Dan Zhang, Guo-Cheng Yuan, Guoji Guo. Tracing cell-type evolution by cross-species comparison of cell atlases. Cell Reports. Volume 34, Issue 9, 2021.
 https://doi.org/10.1016/j.celrep.2021.108803.
 https://www.sciencedirect.com/science/article/pii/S2211124721001170
+
+**March 11:** Gabby
 
 # Fall 2021
 Readings on Genetic Conflict. 
