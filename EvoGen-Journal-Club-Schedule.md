@@ -33,9 +33,8 @@ Topic for the remainder of the journal club will be recent papers related to cur
 
 **March 4:** Hope 
 
-*Discussion Paper: Jingjing Wang, Huiyu Sun, Mengmeng Jiang, Jiaqi Li, Peijing Zhang, Haide Chen, Yuqing Mei, Lijiang Fei, Shujing Lai, Xiaoping Han, Xinhui Song, Suhong Xu, Ming Chen, Hongwei Ouyang, Dan Zhang, Guo-Cheng Yuan, Guoji Guo. Tracing cell-type evolution by cross-species comparison of cell atlases. Cell Reports. Volume 34, Issue 9, 2021.
-https://doi.org/10.1016/j.celrep.2021.108803.
-https://www.sciencedirect.com/science/article/pii/S2211124721001170
+Butterfly eyespots evolved via cooption of an ancestral gene-regulatory network that also patterns antennae, legs, and wings
+https://www.pnas.org/content/119/8/e2108661119
 
 **March 11:** Gabby
 
