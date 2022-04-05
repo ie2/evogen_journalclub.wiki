@@ -1,3 +1,27 @@
+# Spring 2022
+Term topic: Ancient/Paleolithic evolution
+
+**April 1: Organizational Meeting**
+
+**April 8: **
+*Discussion Paper:*
+
+**April 15: **
+
+**April 22: **
+
+**April 29: ** 
+
+**May 6: **
+
+**May 13: **
+
+**May 20: **
+
+**May 27: **
+
+**June 3: **
+
 # Winter 2022 
 Term topic: Research Related Papers
 
