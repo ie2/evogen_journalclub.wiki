@@ -3,8 +3,8 @@ Term topic: Ancient/Paleolithic evolution
 
 **April 1: Organizational Meeting**
 
-**April 8: **
-*Discussion Paper:*
+**April 8: Rose A. **
+*Discussion Paper:* Estimating the distribution of carotenoid coloration in skin and integumentary structures of birds and extinct dinosaurs
 
 **April 15: **
 
