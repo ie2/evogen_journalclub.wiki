@@ -14,9 +14,9 @@ Term topic: Ancient/Paleolithic evolution
 
 **April 22: Victoria C**
 
-**April 29: ** 
+**April 29: LyAndra** 
 
-**May 6: **
+**May 6: Masha**
 
 **May 13: **
 
