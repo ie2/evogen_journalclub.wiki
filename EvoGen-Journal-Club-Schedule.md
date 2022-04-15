@@ -12,7 +12,7 @@ Term topic: Ancient/Paleolithic evolution
 *Discussion Paper:* Librado, P., Khan, N., Fages, A. et al. The origins and spread of domestic horses from the Western Eurasian steppes. Nature 598, 634–640 (2021). https://doi.org/10.1038/s41586-021-04018-9. https://www.nature.com/articles/s41586-021-04018-9
 
 
-**April 22: **
+**April 22: Victoria C**
 
 **April 29: ** 
 
