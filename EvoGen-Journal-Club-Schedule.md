@@ -14,6 +14,8 @@ Term topic: Ancient/Paleolithic evolution
 
 **April 22: Victoria C**
 
+*Discussion Paper:*  Paul, G.S., Persons, W.S. & Van Raalte, J. The Tyrant Lizard King, Queen and Emperor: Multiple Lines of Morphological and Stratigraphic Evidence Support Subtle Evolution and Probable Speciation Within the North American Genus Tyrannosaurus. Evol Biol (2022). https://doi.org/10.1007/s11692-022-09561-5  https://link.springer.com/article/10.1007/s11692-022-09561-5
+
 **April 29: LyAndra** 
 
 **May 6: Masha**
