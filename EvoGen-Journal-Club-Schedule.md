@@ -24,7 +24,7 @@ Term topic: Ancient/Paleolithic evolution
 
 **May 20: **
 
-**May 27: **
+**May 27: Hope **
 
 **June 3: **
 
