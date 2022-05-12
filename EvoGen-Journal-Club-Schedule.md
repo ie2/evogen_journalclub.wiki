@@ -18,6 +18,8 @@ Term topic: Ancient/Paleolithic evolution
 
 **April 29: LyAndra** 
 
+*Discussion Paper:* https://www.science.org/doi/epdf/10.1126/science.1254390
+
 **May 6: Masha**
 
 **May 13: No Journal Club**
