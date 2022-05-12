@@ -20,11 +20,12 @@ Term topic: Ancient/Paleolithic evolution
 
 **May 6: Masha**
 
-**May 13: **
+**May 13: No Journal Club**
+Instead, check out several of our journal club members who are presenting at the Grad Research Forum!
 
 **May 20: **
 
-**May 27: Hope **
+**May 27: Hope**
 
 **June 3: **
 
