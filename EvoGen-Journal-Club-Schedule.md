@@ -26,9 +26,13 @@ Term topic: Ancient/Paleolithic evolution
 
 Instead, check out several of our journal club members who are presenting at the Grad Research Forum!
 
-**May 20: **
+**May 20: Hope**
 
-**May 27: Hope**
+*Discussion Paper:* https://www.pnas.org/doi/epdf/10.1073/pnas.1420208112
+
+**May 27: Andy**
+
+*Discussion Paper:* https://www.nature.com/articles/nature09105
 
 **June 3: **
 
