@@ -22,6 +22,8 @@ Term topic: Ancient/Paleolithic evolution
 
 **May 6: Masha**
 
+*Discussion Paper:* Reynoso-García, J., Narganes-Storde, Y., Santiago-Rodriguez, T. M., & Toranzos, G. A. (2022). Mycobiome-Host Coevolution? The Mycobiome of Ancestral Human Populations Seems to Be Different and Less Diverse Than Those of Extant Native and Urban-Industrialized Populations. Microorganisms, 10(2), 459. https://doi.org/10.3390/microorganisms10020459
+
 **May 13: No Journal Club**
 
 Instead, check out several of our journal club members who are presenting at the Grad Research Forum!
