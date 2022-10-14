@@ -1,5 +1,6 @@
 # Fall 2022
 Term topic: Ethics in population genetics and evolution
+Fridays @3pm
 
 **September 30: Organizational Meeting**
 
