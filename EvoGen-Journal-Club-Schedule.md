@@ -1,3 +1,59 @@
+#Fall 2022
+Term topic: Ethics in population genetics and evolution
+
+**September 30: Organizational Meeting**
+
+**October 7: Rose A.**
+
+*Discussion Paper(s):* Kamath et al. 2022. Nature, Data, and Power: How Hegemonies Shaped This Special Section. Am Nat 200(1). https://www.journals.uchicago.edu/doi/10.1086/720001
+
+Holmes. 2018. What happens when geneticists talk sloppily about race. The Atlantic. https://www.theatlantic.com/science/archive/2018/04/reich-genetics-racism/558818/ 
+
+**October 14: Caitlin S.**
+
+*Discussion Paper:* Weasel. 2022. How Neanderthals Became White: The Introgression of Race into Contemporary Human Evolutionary Genetics. Am. Nat. 200(1): 129-139. https://www.journals.uchicago.edu/doi/pdf/10.1086/720130
+
+**October 21:**
+
+*Discussion Paper:*
+
+**October 28:**
+
+*Discussion Paper:*
+
+**October 7: Rose A.**
+
+*Discussion Paper:*
+
+**October 7: Rose A.**
+
+*Discussion Paper:*
+
+**November 4:**
+
+*Discussion Paper:*
+
+**November 11:**
+
+*Discussion Paper:*
+
+**November 18:**
+
+*Discussion Paper:*
+
+**November 25: Thanksgiving, no meeting**
+
+
+**December 2:**
+
+*Discussion Paper:*
+
+**December 9:**
+
+*Discussion Paper:*
+
+---------------------------------------------------------
+
 # Spring 2022
 Term topic: Ancient/Paleolithic evolution
 
