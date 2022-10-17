@@ -26,9 +26,9 @@ Holmes. 2018. What happens when geneticists talk sloppily about race. The Atlant
 
 *Discussion Paper:*
 
-**November 11:**
+**November 11:** Victoria C.**
 
-*Discussion Paper:*
+*Discussion Paper:*  [Dung SK, López A, Barragan EL, Reyes RJ, Thu R, Castellanos E, Catalan F,  Huerta-Sánchez E, Rohlfs RV. Illuminating Women's Hidden Contribution to  Historical Theoretical Population Genetics. Genetics. 2019 Feb;211(2):363-366.  doi: 10.1534/genetics.118.301277. PMID: 30733376; PMCID: PMC6366915.](https://academic.oup.com/genetics/article/211/2/363/5931132)
 
 **November 18:**
 
