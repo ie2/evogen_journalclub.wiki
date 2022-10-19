@@ -14,15 +14,15 @@ Holmes. 2018. What happens when geneticists talk sloppily about race. The Atlant
 
 *Discussion Paper:* Weasel. 2022. How Neanderthals Became White: The Introgression of Race into Contemporary Human Evolutionary Genetics. Am. Nat. 200(1): 129-139. https://www.journals.uchicago.edu/doi/pdf/10.1086/720130
 
-**October 21:**
+**October 21: Sabrina M.**
 
-*Discussion Paper:*
+*Discussion Paper:* Kaplan JM, Fullerton SM. 2022. Polygenic risk, population structure and ongoing difficulties with race in human genetics. Phil. Trans. R. Soc. B 377: 20200427. https://doi.org/10.1098/rstb.2020.0427
 
 **October 28:**
 
 *Discussion Paper:*
 
-**November 4: Sabrina M.**
+**November 4:**
 
 *Discussion Paper:*
 
