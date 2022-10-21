@@ -22,7 +22,7 @@ Holmes. 2018. What happens when geneticists talk sloppily about race. The Atlant
 
 *Discussion Paper:*
 
-**November 4:**
+**November 4: Gabby**
 
 *Discussion Paper:*
 
