@@ -18,9 +18,9 @@ Holmes. 2018. What happens when geneticists talk sloppily about race. The Atlant
 
 *Discussion Paper:* Kaplan JM, Fullerton SM. 2022. Polygenic risk, population structure and ongoing difficulties with race in human genetics. Phil. Trans. R. Soc. B 377: 20200427. https://doi.org/10.1098/rstb.2020.0427
 
-**October 28:**
+**October 28:** Hope 
 
-*Discussion Paper:*
+*Discussion Paper:* Branch, Klingler, Byers,Panofsky, Peers 2022. Discussions of the “Not So Fit”: How Ableism Limits Diverse Thought and Investigative Potential in Evolutionary Biology. https://www.journals.uchicago.edu/doi/10.1086/720003
 
 **November 4: Gabby**
 
