@@ -1,3 +1,11 @@
+# Winter 2023
+Term topic: Hairlessness
+Fridays @3pm
+
+**January 20: Jordan R.**
+
+**January 27: Masha K.**
+
 # Fall 2022
 Term topic: Ethics in population genetics and evolution
 Fridays @3pm
