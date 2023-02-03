@@ -8,6 +8,8 @@ Fridays @3pm
 
 **February 3: Clara R.**
 
+**February 10: Rose A.**
+
 # Fall 2022
 Term topic: Ethics in population genetics and evolution
 Fridays @3pm
