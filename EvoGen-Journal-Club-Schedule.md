@@ -1,3 +1,29 @@
+# Spring 2023
+Term topic: Cryptids
+Fridays @ 4 PM
+
+**April 7: Organizational meeting**
+
+**April 14: Clara R.**
+
+*Discussion Paper:* Ketchum, M.S., Wojtkiewicz, P.W., Watts, A.B., et al. Novel North American Hominins, Next Generation Sequencing of Three Whole Genomes and Associated Studies. De Novo (2012). https://sasquatchgenomeproject.org/linked/novel-north-american-hominins-final-pdf-download.pdf
+
+**April 21:**
+
+**April 28:**
+
+**May 5:**
+
+**May 12:**
+
+**May 19:**
+
+**May 26:**
+
+**June 2:**
+
+**June 9:**
+
 # Winter 2023
 Term topic: Hairlessness
 Fridays @3pm
