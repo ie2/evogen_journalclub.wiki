@@ -13,7 +13,9 @@ Fridays @ 4 PM
 
 **April 21:**
 
-**April 28:**
+**April 28: Hope H.** 
+
+*Discussion Paper:* Amemiya, C., Alföldi, J., Lee, A. et al. The African coelacanth genome provides insights into tetrapod evolution. Nature 496, 311–316 (2013). https://doi.org/10.1038/nature12027
 
 **May 5:**
 
