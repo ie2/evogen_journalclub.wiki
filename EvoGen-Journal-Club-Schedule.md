@@ -1,7 +1,7 @@
 # Spring 2023
 Term topic: Cryptids
 
-Fridays @ 4 PM
+Fridays @ 4 PM in the tea room
 
 [A list of paper ideas!](https://docs.google.com/document/d/1Uuwi8ztCEKv4z96iwx-PaG4EVvbPzVb0Tvb6Mov_0Mw/edit?usp=sharing)
 
