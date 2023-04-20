@@ -13,7 +13,7 @@ Fridays @ 4 PM in the tea room
 
 **April 21:**
 
-**April 28:** 
+**April 28: Rose A. ** Feigin, C.Y., Newton, A.H., Doronina, L. et al. Genome of the Tasmanian tiger provides insights into the evolution and demography of an extinct marsupial carnivore. Nat Ecol Evol 2, 182–192 (2018). https://doi.org/10.1038/s41559-017-0417-y
 
 **May 5: Victoria C. ** [Genomics: Testing the limits of de-extinction](https://www.sciencedirect.com/science/article/pii/S0960982222004183)
 
