@@ -15,7 +15,7 @@ Fridays @ 4 PM in the tea room
 
 **April 28:** 
 
-**May 5:** Victoria C.
+**May 5: Victoria C. ** [Genomics: Testing the limits of de-extinction](https://www.sciencedirect.com/science/article/pii/S0960982222004183)
 
 **May 12:Hope H.**
 
