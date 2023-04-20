@@ -15,7 +15,7 @@ Fridays @ 4 PM in the tea room
 
 **April 28:** 
 
-**May 5:**
+**May 5:** Victoria C.
 
 **May 12:Hope H.**
 
