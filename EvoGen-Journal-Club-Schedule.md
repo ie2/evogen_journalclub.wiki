@@ -11,11 +11,11 @@ Fridays @ 4 PM in the tea room
 
 *Discussion Paper:* Ketchum, M.S., Wojtkiewicz, P.W., Watts, A.B., et al. Novel North American Hominins, Next Generation Sequencing of Three Whole Genomes and Associated Studies. De Novo (2012). https://sasquatchgenomeproject.org/linked/novel-north-american-hominins-final-pdf-download.pdf
 
-**April 21:**
-
-**April 28: Rose A.** 
+**April 21: Rose A.** 
 
 *Discussion Paper:* Feigin, C.Y., Newton, A.H., Doronina, L. et al. Genome of the Tasmanian tiger provides insights into the evolution and demography of an extinct marsupial carnivore. Nat Ecol Evol 2, 182–192 (2018). https://doi.org/10.1038/s41559-017-0417-y
+
+**April 28: EVO WIBO**
 
 **May 5: Victoria C. ** [Genomics: Testing the limits of de-extinction](https://www.sciencedirect.com/science/article/pii/S0960982222004183)
 
@@ -23,7 +23,7 @@ Fridays @ 4 PM in the tea room
 
 *Discussion Paper:* Amemiya, C., Alföldi, J., Lee, A. et al. The African coelacanth genome provides insights into tetrapod evolution. Nature 496, 311–316 (2013). https://doi.org/10.1038/nature12027
 
-**May 19:**
+**May 19: Titas S.**
 
 **May 26:**
 
