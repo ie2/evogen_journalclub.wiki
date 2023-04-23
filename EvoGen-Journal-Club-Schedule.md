@@ -19,7 +19,9 @@ Fridays @ 4 PM in the tea room
 
 *No journal club this week*
 
-**May 5: Victoria C.** [Genomics: Testing the limits of de-extinction](https://www.sciencedirect.com/science/article/pii/S0960982222004183)
+**May 5: Victoria C.** 
+
+*Discussion Paper:* Schlebusch, C. M. (2022). Genomics: Testing the limits of de-extinction. Current Biology, 32(7), R324–R327. doi:10.1016/j.cub.2022.03.023
 
 **May 12: Hope H.**
 
