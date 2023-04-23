@@ -17,9 +17,11 @@ Fridays @ 4 PM in the tea room
 
 **April 28: EVO WIBO**
 
-**May 5: Victoria C. ** [Genomics: Testing the limits of de-extinction](https://www.sciencedirect.com/science/article/pii/S0960982222004183)
+*No journal club this week*
 
-**May 12:Hope H.**
+**May 5: Victoria C.** [Genomics: Testing the limits of de-extinction](https://www.sciencedirect.com/science/article/pii/S0960982222004183)
+
+**May 12: Hope H.**
 
 *Discussion Paper:* Amemiya, C., Alföldi, J., Lee, A. et al. The African coelacanth genome provides insights into tetrapod evolution. Nature 496, 311–316 (2013). https://doi.org/10.1038/nature12027
 
