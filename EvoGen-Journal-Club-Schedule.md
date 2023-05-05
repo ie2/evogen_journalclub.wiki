@@ -29,7 +29,7 @@ Fridays @ 4 PM in the tea room
 
 **May 19: Titas S.**
 
-**May 26:**
+**May 26: Gabby C.**
 
 **June 2:**
 
