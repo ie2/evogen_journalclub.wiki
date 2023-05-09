@@ -23,15 +23,15 @@ Fridays @ 4 PM in the tea room
 
 *Discussion Paper:* Schlebusch, C. M. (2022). Genomics: Testing the limits of de-extinction. Current Biology, 32(7), R324–R327. https://doi.org/10.1016/j.cub.2022.03.023
 
-**May 12: Hope H.**
-
-*Discussion Paper:* Amemiya, C., Alföldi, J., Lee, A. et al. The African coelacanth genome provides insights into tetrapod evolution. Nature 496, 311–316 (2013). https://doi.org/10.1038/nature12027
+**May 12: **
 
 **May 19: Titas S.**
 
 **May 26: Gabby C.**
 
-**June 2:**
+**June 2: Hope **
+
+*Discussion Paper:* Amemiya, C., Alföldi, J., Lee, A. et al. The African coelacanth genome provides insights into tetrapod evolution. Nature 496, 311–316 (2013). https://doi.org/10.1038/nature12027
 
 **June 9:**
 
