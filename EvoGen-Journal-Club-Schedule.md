@@ -14,11 +14,11 @@ October 27:
 
 November 3:
 
-November 10:
+November 10:Carla And Avika
 
 November 17:
 
-November 24:
+November 24:Hope and Victoria
 
 December 1:
 
