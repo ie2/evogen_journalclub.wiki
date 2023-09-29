@@ -1,3 +1,27 @@
+# Fall 2023
+
+Term topic: Scientific communication in context
+
+September 29: Organizational meeting
+
+October 6:
+
+October 13:
+
+October 20:
+
+October 27:
+
+November 3:
+
+November 10:
+
+November 17:
+
+November 24:
+
+December 1:
+
 # Spring 2023
 Term topic: Cryptids
 
