@@ -2,25 +2,29 @@
 
 Term topic: Scientific communication in context
 
-September 29: Organizational meeting
+**September 29:** Organizational meeting
 
-October 6: Clara - [Going vegetarian? The dietary choice may be influenced by your genes.](https://www.yahoo.com/lifestyle/going-vegetarian-dietary-choice-may-180000212.html) Yaseen et al. 2023 https://doi.org/10.1371/journal.pone.0291305
+**October 6:** Clara 
 
-October 13:
+> Article: [Going vegetarian? The dietary choice may be influenced by your genes.](https://www.yahoo.com/lifestyle/going-vegetarian-dietary-choice-may-180000212.html) 
 
-October 20:
+> Paper: Yaseen et al. 2023 https://doi.org/10.1371/journal.pone.0291305
 
-October 27:
+**October 13:**
 
-November 3:
+**October 20:**
 
-November 10:Carla And Avika
+**October 27:**
 
-November 17:
+**November 3:**
 
-November 24:Hope and Victoria
+**November 10:** Carla And Avika
 
-December 1:
+**November 17:**
+
+**November 24:** Hope and Victoria
+
+**December 1:**
 
 # Spring 2023
 Term topic: Cryptids
