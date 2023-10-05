@@ -6,9 +6,9 @@ Term topic: Scientific communication in context
 
 **October 6:** Clara 
 
-> Article: [Going vegetarian? The dietary choice may be influenced by your genes.](https://www.yahoo.com/lifestyle/going-vegetarian-dietary-choice-may-180000212.html) 
+*Article:* [Going vegetarian? The dietary choice may be influenced by your genes.](https://www.yahoo.com/lifestyle/going-vegetarian-dietary-choice-may-180000212.html) 
 
-> Paper: Yaseen et al. 2023 https://doi.org/10.1371/journal.pone.0291305
+*Paper:* Yaseen et al. 2023 https://doi.org/10.1371/journal.pone.0291305
 
 **October 13:**
 
