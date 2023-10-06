@@ -12,7 +12,7 @@ Term topic: Scientific communication in context
 
 **October 13:**
 
-**October 20:**
+**October 20:** Amberly
 
 **October 27:**
 
