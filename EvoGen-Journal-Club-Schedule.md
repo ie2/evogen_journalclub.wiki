@@ -2,6 +2,8 @@
 
 Term topic: Scientific communication in context
 
+Fridays @ 3 PM at Rennie's
+
 **September 29:** Organizational meeting
 
 **October 6:** Clara 
