@@ -10,7 +10,11 @@ Term topic: Scientific communication in context
 
 *Paper:* Yaseen et al. 2023 https://doi.org/10.1371/journal.pone.0291305
 
-**October 13:**
+**October 13:** Aubrey
+
+*Article:* [French Study Finds Tumors and Organ Damage in Rats Fed Monsanto Corn](https://truthout.org/articles/french-study-finds-tumors-and-organ-damage-in-rats-fed-monsanto-corn/) (and a [follow-up](https://truthout.org/articles/in-depth-journal-retracts-independent-study-linking-monsanto-gmo-corn-to-cancer-in-rats/) after the retraction
+
+*Paper:* Seralini et al. 2012 https://doi.org/10.1016/j.fct.2012.08.005 (and [retraction notice](https://doi.org/10.1016/j.fct.2013.11.047)
 
 **October 20:** Amberly
 
