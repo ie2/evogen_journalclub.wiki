@@ -20,6 +20,10 @@ Fridays @ 3 PM at Rennie's
 
 **October 20:** Amberly
 
+*Article:* [Cheap hair lice drug may cut the risk of hospitalized Covid patients dying by up to 80%, study finds](https://www.dailymail.co.uk/news/article-9110301/Cheap-hair-lice-drug-cut-risk-hospitalised-Covid-patients-dying-80-study-finds.html), and [Huge study supporting ivermectin as Covid treatment withdrawn over ethical concerns](https://www.theguardian.com/science/2021/jul/16/huge-study-supporting-ivermectin-as-covid-treatment-withdrawn-over-ethical-concerns) 
+
+*Paper:* Elgazzar et al. 2020 https://doi.org/10.21203/rs.3.rs-100956/v3 (before it was withdrawn)
+
 **October 27:**
 
 **November 3:**
