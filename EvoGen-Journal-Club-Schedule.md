@@ -24,6 +24,8 @@ Fridays @ 3 PM at Rennie's
 
 *Paper:* Elgazzar et al. 2020 https://doi.org/10.21203/rs.3.rs-100956/v3 (before it was withdrawn)
 
+*Raw Data:* Download at: https://osf.io/e4rmk
+
 **October 27:**
 
 **November 3:**
