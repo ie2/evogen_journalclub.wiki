@@ -26,7 +26,9 @@ Fridays @ 3 PM at Rennie's
 
 *Raw Data:* Download at: https://osf.io/e4rmk (raw data password: 1234)
 
-**October 27:**
+**October 27:** SACNAS in Portland!
+
+Casual discussion about the intersection between AI and science writing
 
 **November 3:**
 
