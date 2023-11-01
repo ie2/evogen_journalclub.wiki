@@ -32,11 +32,11 @@ Casual discussion about the intersection between AI and science writing
 
 **November 3:**
 
-**November 10:** Carla And Avika
+**November 10:** Veterans Day: Carla And Avika
 
 **November 17:**
 
-**November 24:** Veterans Day: Hope and Victoria
+**November 24:** Hope and Victoria
 
 **December 1:**
 
