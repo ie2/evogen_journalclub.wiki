@@ -36,7 +36,7 @@ Casual discussion about the intersection between AI and science writing
 
 **November 17:**
 
-**November 24:** Hope and Victoria
+**November 24:** Veterans Day: Hope and Victoria
 
 **December 1:**
 
