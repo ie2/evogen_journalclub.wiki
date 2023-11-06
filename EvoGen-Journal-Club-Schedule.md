@@ -30,15 +30,15 @@ Fridays @ 3 PM at Rennie's
 
 Casual discussion about the intersection between AI and science writing
 
-**November 3:**
+**November 3:** Carla And Avika
 
-**November 10:** Veterans Day: Carla And Avika
+**November 10:** Veterans Day
 
-**November 17:**
+**November 17:** Masha and LyAndra
 
-**November 24:** Hope and Victoria
+**November 24:** Thanksgiving
 
-**December 1:**
+**December 1:** Hope and Victoria
 
 # Spring 2023
 Term topic: Cryptids
