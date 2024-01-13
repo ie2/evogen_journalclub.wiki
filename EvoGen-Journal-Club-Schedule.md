@@ -1,3 +1,11 @@
+# Winter 2024
+
+Term topic: Evolution of sex
+
+Fridays @ 4PM in LISB
+
+**January 19:** https://www.journals.uchicago.edu/doi/10.1086/599084
+
 # Fall 2023
 
 Term topic: Scientific communication in context
