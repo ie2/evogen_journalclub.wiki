@@ -2,9 +2,27 @@
 
 Term topic: Evolution of sex
 
-Fridays @ 4PM in LISB
+Fridays @ 3PM in LISB
 
-**January 19:** https://www.journals.uchicago.edu/doi/10.1086/599084
+**January 12:** Organizational
+
+**January 19:** [The Evolutionary Enigma of Sex.](https://www.journals.uchicago.edu/doi/abs/10.1086/599084) Sarah P. Otto. The American Naturalist 2009 174:S1, S1-S14
+
+**January 26:**
+
+**February 2:**
+
+**February 9:**
+
+**February 16:**
+
+**February 23:**
+
+**March 1:**
+
+**March 9:**
+
+**March 16:**
 
 # Fall 2023
 
