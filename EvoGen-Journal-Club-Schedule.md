@@ -6,9 +6,9 @@ Fridays @ 3PM in LISB
 
 **January 12:** Organizational
 
-**January 19:** [The Evolutionary Enigma of Sex.](https://www.journals.uchicago.edu/doi/abs/10.1086/599084) Sarah P. Otto. The American Naturalist 2009 174:S1, S1-S14
+**January 19:** Sarah P. Otto. [The Evolutionary Enigma of Sex.](https://www.journals.uchicago.edu/doi/abs/10.1086/599084) The American Naturalist 2009 174:S1, S1-S14
 
-**January 26:**
+**January 26:** Andy - Peck JR. [A ruby in the rubbish: beneficial mutations, deleterious mutations and the evolution of sex.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1205982/) Genetics. 1994 Jun;137(2):597-606.
 
 **February 2:** Hope presents (still choosing a paper)
 
