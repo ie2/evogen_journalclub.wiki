@@ -10,7 +10,7 @@ Fridays @ 3PM in LISB
 
 **January 26:**
 
-**February 2:**
+**February 2:** Hope presents (still choosing a paper)
 
 **February 9:**
 
