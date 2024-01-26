@@ -6,9 +6,9 @@ Fridays @ 3PM in LISB
 
 **January 12:** Organizational
 
-**January 19:** Sarah P. Otto. [The Evolutionary Enigma of Sex.](https://www.journals.uchicago.edu/doi/abs/10.1086/599084) The American Naturalist 2009 174:S1, S1-S14
+**January 19:** Sarah P. Otto. (2009) [The Evolutionary Enigma of Sex.](https://www.journals.uchicago.edu/doi/abs/10.1086/599084) The American Naturalist 174:S1, S1-S14
 
-**January 26:** Andy - Peck JR. [A ruby in the rubbish: beneficial mutations, deleterious mutations and the evolution of sex.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1205982/) Genetics. 1994 Jun;137(2):597-606.
+**January 26:** Andy - Peck JR. (1994) [A ruby in the rubbish: beneficial mutations, deleterious mutations and the evolution of sex.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1205982/) Genetics. 137(2):597-606.
 
 **February 2:** Hope presents (still choosing a paper)
 
@@ -18,7 +18,7 @@ Fridays @ 3PM in LISB
 
 **February 23:**
 
-**March 1:** Jose - Radzvilavicius AL, Hadjivasiliou Z, Pomiankowski A, Lane N (2016) [Selection for Mitochondrial Quality Drives Evolution of the Germline.](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2000410) PLOS Biology 14(12): e2000410.
+**March 1:** Jose - Radzvilavicius AL, Hadjivasiliou Z, Pomiankowski A, Lane N. (2016) [Selection for Mitochondrial Quality Drives Evolution of the Germline.](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2000410) PLOS Biology 14(12): e2000410.
 
 **March 9:**
 
