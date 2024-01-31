@@ -10,7 +10,7 @@ Fridays @ 3PM in LISB
 
 **January 26:** Andy - Peck JR. (1994) [A ruby in the rubbish: beneficial mutations, deleterious mutations and the evolution of sex.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1205982/) Genetics. 137(2):597-606.
 
-**February 2:** Hope - Poullet et al. (2016) [Complex heterochrony underlies the evolution of Caenorhabditis elegans hermaphrodite sex allocation] https://academic.oup.com/evolut/article/70/10/2357/6852021?login=true
+**February 2:** Hope - Poullet et al. (2016) [Complex heterochrony underlies the evolution of Caenorhabditis elegans hermaphrodite sex allocation](https://academic.oup.com/evolut/article/70/10/2357/6852021?login=true)
 
 **February 9:**
 
