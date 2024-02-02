@@ -12,7 +12,7 @@ Fridays @ 3PM in LISB
 
 **February 2:** Hope - Poullet et al. (2016) [Complex heterochrony underlies the evolution of Caenorhabditis elegans hermaphrodite sex allocation](https://academic.oup.com/evolut/article/70/10/2357/6852021?login=true)
 
-**February 9:**
+**February 9:** Victoria 
 
 **February 16:**
 
