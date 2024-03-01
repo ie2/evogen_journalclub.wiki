@@ -14,7 +14,7 @@ Fridays @ 3PM in LISB
 
 **February 9:** Victoria - Valenzuela et al. (2011) [Are all sex chromosomes created equal?](https://www.sciencedirect.com/science/article/pii/S0168952511000667#:~:text=U%2C%20V%2C%20W%20and%20Y,outcome%20of%20sexually%20antagonistic%20selection.)
 
-**February 16:**
+**February 16:** Clara
 
 **February 23:**
 
