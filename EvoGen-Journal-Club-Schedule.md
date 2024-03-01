@@ -16,7 +16,7 @@ Fridays @ 3PM in LISB
 
 **February 16:** Clara
 
-**February 23:**
+**February 23:** Avika
 
 **March 1:** Jose - Radzvilavicius AL, Hadjivasiliou Z, Pomiankowski A, Lane N. (2016) [Selection for Mitochondrial Quality Drives Evolution of the Germline.](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2000410) PLOS Biology 14(12): e2000410.
 
