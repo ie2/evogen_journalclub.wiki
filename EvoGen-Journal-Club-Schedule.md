@@ -20,9 +20,9 @@ Fridays @ 3PM in LISB
 
 **March 1:** Jose - Radzvilavicius AL, Hadjivasiliou Z, Pomiankowski A, Lane N. (2016) [Selection for Mitochondrial Quality Drives Evolution of the Germline.](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2000410) PLOS Biology 14(12): e2000410.
 
-**March 9:**
+**March 8:**
 
-**March 16:**
+**March 15:** Angel - Charlesworth, D., Charlesworth, B. & Marais, G. (2005) [Steps in the evolution of heteromorphic sex chromosomes.](https://doi.org/10.1038/sj.hdy.6800697) Heredity 95, 118–128. 
 
 # Fall 2023
 
