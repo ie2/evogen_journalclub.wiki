@@ -1,3 +1,40 @@
+# Spring 2024
+
+Term topic: Ancient DNA
+
+4/5 -- organizational
+
+4/12 -- Go to Laura Weyrich Seminar (noon Friday; IE2 Seminar); Hang out with speaker at JC
+
+4/19 --
+
+4/26 --
+
+5/3 --
+
+5/10 --
+
+5/17 --
+
+5/24 --
+
+5/31 --
+
+6/7 --
+
+possible papers:
+
+https://www.nature.com/articles/s42003-023-05642-z
+https://www.nature.com/articles/s41586-023-06923-7
+https://www.nature.com/articles/s41467-023-38393-w
+[https://www.science.org/doi/full/10.1126/science.ade4995?casa_token=4ish08JeZg0AAAAA[…]CqAHSVg0kwC0iJRYaDiMbA85KONbpzGWzQ9qtebcpNhCBQoHqPfXMdAY2f3Xw](https://www.science.org/doi/full/10.1126/science.ade4995?casa_token=4ish08JeZg0AAAAA%3AZu2e1YVEAzy_R166nCqAHSVg0kwC0iJRYaDiMbA85KONbpzGWzQ9qtebcpNhCBQoHqPfXMdAY2f3Xw)
+https://www.nature.com/articles/s41586-023-06771-5
+https://www.nature.com/articles/s41586-023-05754-w
+https://www.pnas.org/doi/abs/10.1073/pnas.2218375120
+https://www.biorxiv.org/content/10.1101/2024.03.15.585102v1.abstract
+https://elifesciences.org/articles/79714
+
+
 # Winter 2024
 
 Term topic: Evolution of sex
