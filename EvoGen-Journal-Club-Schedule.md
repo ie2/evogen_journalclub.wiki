@@ -6,7 +6,7 @@ Term topic: Ancient DNA
 
 4/12 -- Go to Laura Weyrich Seminar (noon Friday; IE2 Seminar); Hang out with speaker at JC
 
-4/19 -- Angel: Blackfoot confederacy ancient DNA/ [Article](https://doi.org/10.1126/sciadv.adl6595); [Press Release](https://www.science.org/content/article/modern-blackfoot-people-descend-ancient-ice-age-lineage?utm_campaign=SciMag&utm_source=Facebook&utm_medium=ownedSocial&mibextid=Zxz2cZ)
+4/19 -- Angel: Blackfoot confederacy ancient DNA [Article](https://doi.org/10.1126/sciadv.adl6595); [Press Release](https://www.science.org/content/article/modern-blackfoot-people-descend-ancient-ice-age-lineage?utm_campaign=SciMag&utm_source=Facebook&utm_medium=ownedSocial&mibextid=Zxz2cZ)
 
 4/26 --
 
@@ -46,7 +46,7 @@ https://elifesciences.org/articles/79714
 
 Non-human aDNA:
 
-[de Flamingh et al. 2021](https://doi.org/10.1016/j.cub.2020.10.086)
+Ancient elephant ivory [de Flamingh et al. 2021](https://doi.org/10.1016/j.cub.2020.10.086)
 
 
 # Winter 2024
