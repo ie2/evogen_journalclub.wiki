@@ -48,11 +48,15 @@ Non-human aDNA:
 
 Ancient elephant ivory [de Flamingh et al. 2021](https://doi.org/10.1016/j.cub.2020.10.086)
 
-Ethics of aDNA research (suggested by Laura Weyrich!): 
+Ethics of aDNA research (suggested by Laura Weyrich!; short so maybe do together): 
 
 - [Wagner 2020 AJHG](https://doi.org/10.1016/j.ajhg.2020.06.017)
 - [Alpaslan-Roodenberg 2021 Nature](https://doi.org/10.1038/s41586-021-04008-x)
 - [Kowal 2023 HGG Adv](https://doi.org/10.1016/j.xhgg.2022.100161)
+
+Other considerations
+
+- [Copper & Poinar 2000 Nature](https://doi.org/10.1126/science.289.5482.1139b) Short paper, so maybe as part of a different discussion
 
 
 # Winter 2024
