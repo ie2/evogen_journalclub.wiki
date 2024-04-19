@@ -8,7 +8,7 @@ Term topic: Ancient DNA
 
 4/19 -- Angel: Blackfoot confederacy ancient DNA [Article](https://doi.org/10.1126/sciadv.adl6595); [Press Release](https://www.science.org/content/article/modern-blackfoot-people-descend-ancient-ice-age-lineage?utm_campaign=SciMag&utm_source=Facebook&utm_medium=ownedSocial&mibextid=Zxz2cZ)
 
-4/26 --
+4/26 -- Clara: _Yersinia pestis_ genomes reveal plague in Britain 4000 years ago [Article](https://www.nature.com/articles/s41467-023-38393-w)
 
 5/3 -- Aubrey: Ancient and modern genomes unravel the evolutionary history of the rhinoceros family [Article] (https://www.sciencedirect.com/science/article/pii/S0092867421008916)
 
