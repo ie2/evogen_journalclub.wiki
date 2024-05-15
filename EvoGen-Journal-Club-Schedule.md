@@ -14,9 +14,9 @@ Term topic: Ancient DNA
 
 5/10 --
 
-5/17 --
+5/17 -- Hope: Sourcing Elephant Ivory from a Sixteenth-Century Portuguese Shipwreck [Article](https://www.sciencedirect.com/science/article/pii/S0960982220316638?via%3Dihub)
 
-5/24 -- Hope: Sourcing Elephant Ivory from a Sixteenth-Century Portuguese Shipwreck [Article](https://www.sciencedirect.com/science/article/pii/S0960982220316638?via%3Dihub)
+5/24 -- 
 
 5/31 -- 
 
