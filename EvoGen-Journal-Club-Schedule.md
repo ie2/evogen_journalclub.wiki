@@ -20,7 +20,7 @@ Term topic: Ancient DNA
 
 5/31 -- Jordan: Article: [Genetic continuity and change among the Indigenous peoples of California](https://www.nature.com/articles/s41586-023-06771-5)
 
-6/7 --
+6/7 -- Masha: TBA
 
 possible papers:
 
