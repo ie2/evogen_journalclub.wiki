@@ -16,7 +16,7 @@ Term topic: Ancient DNA
 
 5/17 -- Hope: Sourcing Elephant Ivory from a Sixteenth-Century Portuguese Shipwreck [Article](https://www.sciencedirect.com/science/article/pii/S0960982220316638?via%3Dihub)
 
-5/24 -- Andy
+5/24 -- Andy: https://www.biorxiv.org/content/10.1101/2023.03.16.532919v4
 
 5/31 -- Jordan: Article: [Genetic continuity and change among the Indigenous peoples of California](https://www.nature.com/articles/s41586-023-06771-5)
 
