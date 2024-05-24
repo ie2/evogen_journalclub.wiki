@@ -12,7 +12,7 @@ Term topic: Ancient DNA
 
 5/3 -- Aubrey: Ancient and modern genomes unravel the evolutionary history of the rhinoceros family [Article](https://www.sciencedirect.com/science/article/pii/S0092867421008916)
 
-5/10 --
+5/10 -- Andy
 
 5/17 -- Hope: Sourcing Elephant Ivory from a Sixteenth-Century Portuguese Shipwreck [Article](https://www.sciencedirect.com/science/article/pii/S0960982220316638?via%3Dihub)
 
