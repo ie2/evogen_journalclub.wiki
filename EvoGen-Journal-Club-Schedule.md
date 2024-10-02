@@ -1,8 +1,10 @@
 # Fall 2024
 
+Fridays @ 3 PM in 
+
 **Term topic:**
 
-10/4 -- Organizational
+10/4 -- Organizational (meet in LISB)
 
 10/11 --
 
