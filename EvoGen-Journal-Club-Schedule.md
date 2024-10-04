@@ -1,28 +1,28 @@
 # Fall 2024
 
-Fridays @ 3 PM in 
+Fridays @ 3 PM in Rennie's
 
-**Term topic:**
+**Term topic:** Critical papers for your research!
 
 10/4 -- Organizational (meet in LISB)
 
-10/11 --
+10/11 -- LyAndra
 
-10/18 --
+10/18 -- Masha
 
-10/25 --
+10/25 -- Amberly
 
-11/1 --
+11/1 -- Aubrey
 
-11/8 --
+11/8 -- Emily
 
-11/15 --
+11/15 -- Ananya
 
-11/22 --
+11/22 -- Jose
 
 11/29 -- 🦃
 
-12/6 --
+12/6 -- Sonia
 
 12/13 -- ☠️
 
