@@ -6,9 +6,9 @@ Fridays @ 3 PM in Rennie's
 
 10/4 -- Organizational (meet in LISB)
 
-10/11 -- LyAndra
+10/11 -- LyAndra: Sonal Singhal et al., Stable recombination hotspots in birds.Science350,928-932(2015).DOI:[10.1126/science.aad0843](https://doi.org/10.1126/science.aad0843)
 
-10/18 -- Masha
+10/18 -- Clara: C J Battey, Peter L Ralph, Andrew D Kern, Space is the Place: Effects of Continuous Spatial Structure on Analysis of Population Genetic Data, Genetics, Volume 215, Issue 1, 1 May 2020, Pages 193–214, https://doi.org/10.1534/genetics.120.303143
 
 10/25 -- Amberly
 
