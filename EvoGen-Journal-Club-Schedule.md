@@ -22,7 +22,7 @@ Fridays @ 3 PM in Rennie's
 
 11/29 -- 🦃
 
-12/6 -- Sonia
+12/6 -- Angel
 
 12/13 -- ☠️
 
