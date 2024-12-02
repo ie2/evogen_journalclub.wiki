@@ -22,7 +22,7 @@ Fridays @ 3 PM in Rennie's
 
 11/29 -- 🦃
 
-12/6 -- Angel
+12/6 -- Angel: Nunez et al. 2020 Footprints of natural selection at the mannose-6-phosphate isomerase locus in barnacles. *PNAS* 117 (10) 5376-5385, DOI: [10.1073/pnas.1918232117](https://doi.org/10.1073/pnas.1918232117).
 
 12/13 -- ☠️
 
