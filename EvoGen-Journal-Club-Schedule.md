@@ -1,3 +1,23 @@
+# Winter 2025
+
+1/10 -- organizational
+
+1/17 -- Aubrey - intro to the field!
+
+1/24 -- Angel
+
+1/31 -- Gabriel
+
+2/7 -- 
+
+2/14 -- 
+
+2/21 -- Ben Stone
+
+2/28 -- Bye Sonia :'( </3
+
+
+
 # Fall 2024
 
 Fridays @ 3 PM in Rennie's
