@@ -1,8 +1,12 @@
 # Winter 2025
 
+Meeting 4PM on Fridays in Pac 301
+
+Theme: The evolution of sex! 
+
 1/10 -- organizational
 
-1/17 -- Aubrey - intro to the field!
+1/17 -- Aubrey - review and introduction to the current theories driving the field: HARTFIELD, M. & KEIGHTLEY, P. D. (2012). Current hypotheses for the evolution of sex and recombination. Integrative Zoology, 7(2), 192–209. https://doi.org/10.1111/j.1749-4877.2012.00284.x
 
 1/24 -- Angel
 
@@ -16,7 +20,11 @@
 
 2/28 -- Bye Sonia :'( </3
 
+3/7 --
 
+3/14 --
+
+3/21 --
 
 # Fall 2024
 
