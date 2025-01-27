@@ -10,7 +10,7 @@ Theme: The evolution of sex!
 
 1/24 -- Angel: Tuttle et al. [Divergence and Functional Degradation of a Sex Chromosome-like Supergene](https://www.cell.com/current-biology/fulltext/S0960-9822(15)01562-6) a.k.a, the bird with four sexes.
 
-1/31 -- Gabriel
+1/31 -- Gabriel: Xi et al. Sex chromosome turnover in hybridizing stickleback lineages, Evolution Letters, Volume 8, Issue 5, October 2024, Pages 658–668, https://doi.org/10.1093/evlett/qrae019
 
 2/7 -- 
 
