@@ -12,9 +12,11 @@ Theme: The evolution of sex!
 
 1/31 -- Gabriel: Xi et al. Sex chromosome turnover in hybridizing stickleback lineages, Evolution Letters, Volume 8, Issue 5, October 2024, Pages 658–668, https://doi.org/10.1093/evlett/qrae019
 
-2/7 -- Clara: Lesbian lizards 🧡🤍🩷
+2/7 -- Clara: [A New Diploid Parthenogenetic Whiptail Lizard from Sonora, Mexico, Is the “Missing Link” in the Evolutionary Transition to Polyploidy](https://www.journals.uchicago.edu/doi/abs/10.1086/715056)
+Anthony J. Barley, Tod W. Reeder, Adrián Nieto-Montes de Oca, Charles J. Cole, and Robert C. Thomson
+The American Naturalist 2021 198:2, 295-309 🧡🤍🩷
 
-2/14 -- 
+2/14 -- LyAndra: 
 
 2/21 -- Ben Stone
 
