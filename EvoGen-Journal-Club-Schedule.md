@@ -2,7 +2,7 @@
 
 Meeting 4PM on Fridays in Pac 301
 
-Theme: The evolution of sex! 
+Theme: The evolution of sex and sex chromosomes! 
 
 1/10 -- organizational
 
@@ -16,13 +16,14 @@ Theme: The evolution of sex!
 Anthony J. Barley, Tod W. Reeder, Adrián Nieto-Montes de Oca, Charles J. Cole, and Robert C. Thomson
 The American Naturalist 2021 198:2, 295-309 🧡🤍🩷
 
-2/14 -- LyAndra: 
+2/14 -- LyAndra: Xu, L., Ren, Y., Wu, J. et al. Evolution and expression patterns of the neo-sex chromosomes of the crested ibis. Nat Commun 15, 1670 (2024). https://doi.org/10.1038/s41467-024-46052-x
 
-2/21 -- Ben Stone
+2/21 -- Biology Recruitment Happy Hour!
 
-2/28 -- Bye Sonia :'( </3
+2/28 -- Ben: P. Luijckx, E.K.H. Ho, M. Gasim, S. Chen, A. Stanic, C. Yanchus, Y.S. Kim, & A.F. Agrawal, Higher rates of sex evolve during adaptation to more complex environments, Proc. Natl. Acad. Sci. U.S.A. 114 (3) 534-539, https://doi.org/10.1073/pnas.1604072114 (2017).
+(Bye Sonia :'( </3)
 
-3/7 -- Jordan
+3/7 -- Jordan: Yang Zhou et al. Chromosome-level echidna genome illuminates evolution of multiple sex chromosome system in monotremes, GigaScience, Volume 14, 2025, giae112, https://doi.org/10.1093/gigascience/giae112
 
 3/14 --
 
