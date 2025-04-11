@@ -4,12 +4,14 @@ Meeting 3PM on Fridays at Rennie's (tentative)
 
 * 4/4: Not meeting (Evo-WIBO)
 * 4/11: Organization
-* 4/18:
-* 4/25:
-* 5/2:
-* 5/9:
-* 5/16
-* 5/
+* 4/18: LyAndra
+* 4/25: Gabriel
+* 5/2: Aubrey
+* 5/9: Angel running the show
+* 5/16: Ben
+* 5/23: Clara
+* 
+* 
 
 # Winter 2025
 
