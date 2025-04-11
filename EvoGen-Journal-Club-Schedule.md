@@ -1,3 +1,16 @@
+# Spring 2025
+
+Meeting 3PM on Fridays at Rennie's (tentative)
+
+* 4/4: Not meeting (Evo-WIBO)
+* 4/11: Organization
+* 4/18:
+* 4/25:
+* 5/2:
+* 5/9:
+* 5/16
+* 5/
+
 # Winter 2025
 
 Meeting 4PM on Fridays in Pac 301
