@@ -7,7 +7,7 @@ Meeting 3PM on Fridays at Rennie's (tentative)
 * 4/18: LyAndra
 * 4/25: Gabriel
 * 5/2: Aubrey
-* 5/9: Angel; Livraghi et al. (2024) [Butterfly ncRNA color](https://doi.org/10.1073/pnas.2403326121). Also, check opinion piece by [VanKuren & Kronforst](https://doi.org/10.1073/pnas.2419749121] for some nice insights on the history.
+* 5/9: Angel; Livraghi et al. (2024) [Butterfly ncRNA color](https://doi.org/10.1073/pnas.2403326121). Also, check opinion piece by [VanKuren & Kronforst](https://doi.org/10.1073/pnas.2419749121) for some nice insights on the history.
 * 5/16: Ben
 * 5/23: Clara
 * 
