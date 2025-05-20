@@ -4,14 +4,14 @@ Meeting 3PM on Fridays at Rennie's (tentative)
 
 * 4/4: Not meeting (Evo-WIBO)
 * 4/11: Organization
-* 4/18: LyAndra
-* 4/25: Gabriel
-* 5/2: Aubrey
+* 4/18: LyAndra; Nordén et al. (2021) [Evolution of brilliant iridescent feather nanostructures](https://doi.org/10.7554/eLife.71179) eLife 10:e71179.
+* 4/25: Gabriel; Peng et al. (2024) [Hybrid Mimulus flowers attract a new pollinator.](https://doi.org/10.1111/nph.19668) New Phytol, 242: 1324-1332. 
+* 5/2: Aubrey; Strickland et al. (2021) [A potential role for overdominance in the maintenance of colour variation in the Neotropical tortoise beetle, Chelymorpha alternans](https://doi.org/10.1111/jeb.13779). Journal of Evolutionary Biology, Volume 34, Issue 5, Pages 779–791.
 * 5/9: Angel; Livraghi et al. (2024) [Butterfly ncRNA color](https://doi.org/10.1073/pnas.2403326121). Also, check opinion piece by [VanKuren & Kronforst](https://doi.org/10.1073/pnas.2419749121) for some nice insights on the history.
-* 5/16: Ben
-* 5/23: Clara; Grbic et al. (2015), [Phylogeography and support vector machine classification of colour variation in panther chameleons](https://doi.org/10.1111/mec.13241). Mol Ecol, 24: 3455-3466.
-* 
-* 
+* 5/16: Ben; Archetti et al. (2009) [Unravelling the evolution of autumn colours: an interdisciplinary approach](https://doi.org/10.1016/j.tree.2008.10.006). Trends in Ecology & Evolution, Volume 24, Issue 3, 166 - 173
+* 5/23: Clara; Grbic et al. (2015) [Phylogeography and support vector machine classification of colour variation in panther chameleons](https://doi.org/10.1111/mec.13241). Mol Ecol, 24: 3455-3466.
+* 5/30:
+* 1/6:
 
 # Winter 2025
 
