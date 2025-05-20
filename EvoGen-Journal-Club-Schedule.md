@@ -9,7 +9,7 @@ Meeting 3PM on Fridays at Rennie's (tentative)
 * 5/2: Aubrey
 * 5/9: Angel; Livraghi et al. (2024) [Butterfly ncRNA color](https://doi.org/10.1073/pnas.2403326121). Also, check opinion piece by [VanKuren & Kronforst](https://doi.org/10.1073/pnas.2419749121) for some nice insights on the history.
 * 5/16: Ben
-* 5/23: Clara
+* 5/23: Clara; Grbic et al. (2015), [Phylogeography and support vector machine classification of colour variation in panther chameleons](https://doi.org/10.1111/mec.13241). Mol Ecol, 24: 3455-3466.
 * 
 * 
 
