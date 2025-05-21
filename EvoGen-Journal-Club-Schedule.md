@@ -11,7 +11,7 @@ Meeting 3PM on Fridays at Rennie's (tentative)
 * 5/16: Ben; Archetti et al. (2009) [Unravelling the evolution of autumn colours: an interdisciplinary approach](https://doi.org/10.1016/j.tree.2008.10.006). Trends in Ecology & Evolution, Volume 24, Issue 3, 166 - 173
 * 5/23: Clara; Grbic et al. (2015) [Phylogeography and support vector machine classification of colour variation in panther chameleons](https://doi.org/10.1111/mec.13241). Mol Ecol, 24: 3455-3466.
 * 5/30:
-* 1/6:
+* 6/6:
 
 # Winter 2025
 
