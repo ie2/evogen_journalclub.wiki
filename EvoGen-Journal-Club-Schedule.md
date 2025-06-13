@@ -1,3 +1,19 @@
+# Summer 2025
+
+[_On the Origin of Species_](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species) book club!
+
+* [I: Variation Under Domestication](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-1) & [II: Variation Under Nature](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-2)
+* [III: Struggle for Existence](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-3) & [IV: Natural Selection; or the Survival of the Fittest](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-4)
+* [V: Laws of Variation](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-5)
+* [VI: Difficulties of the Theory](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-6) & [VII: Miscellaneous Objections to the Theory of Natural Selection](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-7)
+* [VIII: Instinct](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-8)
+* [IX: Hybridism](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-9)
+* [X: On the Imperfection of the Geological Record](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-10) & [XI: On the Geological Succession of Organic Beings](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-11)
+* [XII: Geographical Distribution](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-12) & [XIII: Geographical Distribution - Continued](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-13)
+* [XIV: Mutational Affinities of Organic Beings: Morphology - Embryology - Rudimentary Organs - Classification](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-14)
+* [XV: Recapitulation and Conclusion](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-15)
+
+
 # Spring 2025
 
 Meeting 3PM on Fridays at Rennie's (tentative)
