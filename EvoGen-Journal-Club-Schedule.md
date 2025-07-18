@@ -4,16 +4,16 @@ Meeting at 2 PM on Fridays at Provisions!
 
 [_On the Origin of Species_](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species) book club!
 
-* July 4: [I: Variation Under Domestication](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-1) & [II: Variation Under Nature](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-2)
-* July 11: [III: Struggle for Existence](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-3) & [IV: Natural Selection; or the Survival of the Fittest](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-4)
-* July 18: [V: Laws of Variation](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-5)
-* July 25: [VI: Difficulties of the Theory](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-6) & [VII: Miscellaneous Objections to the Theory of Natural Selection](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-7)
-* August 1: [VIII: Instinct](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-8)
-* August 8: [IX: Hybridism](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-9)
-* August 15: [X: On the Imperfection of the Geological Record](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-10) & [XI: On the Geological Succession of Organic Beings](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-11)
-* August 22: [XII: Geographical Distribution](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-12) & [XIII: Geographical Distribution - Continued](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-13)
-* August 29: [XIV: Mutational Affinities of Organic Beings: Morphology - Embryology - Rudimentary Organs - Classification](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-14)
-* September 5: [XV: Recapitulation and Conclusion](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-15)
+* July 11: [I: Variation Under Domestication](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-1) & [II: Variation Under Nature](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-2)
+* July 18: [III: Struggle for Existence](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-3) & [IV: Natural Selection; or the Survival of the Fittest](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-4)
+* July 25: [V: Laws of Variation](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-5)
+* August 1: [VI: Difficulties of the Theory](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-6) & [VII: Miscellaneous Objections to the Theory of Natural Selection](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-7)
+* August 8: [VIII: Instinct](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-8)
+* August 15: [IX: Hybridism](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-9)
+* August 22: [X: On the Imperfection of the Geological Record](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-10) & [XI: On the Geological Succession of Organic Beings](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-11)
+* August 29: [XII: Geographical Distribution](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-12) & [XIII: Geographical Distribution - Continued](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-13)
+* September 5: [XIV: Mutational Affinities of Organic Beings: Morphology - Embryology - Rudimentary Organs - Classification](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-14)
+* September 12: [XV: Recapitulation and Conclusion](https://standardebooks.org/ebooks/charles-darwin/the-origin-of-species/text/chapter-15)
 
 
 # Spring 2025
