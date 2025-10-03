@@ -1,3 +1,20 @@
+# Fall 2025
+
+Meeting at 3 PM on Fridays in PAC301 (Rennie's... a bust 👎 ❌ 🍺)
+
+**THEME:** Protein _evolution_! 🏋️ 💪 
+
+* October 3: Organizational
+* October 10: Aubrey
+* October 17: Kate
+* October 24: Masha (tentative, Clara if not)
+* October 31: Shola
+* November 7: Brennan
+* November 14: Megan
+* November 21: Jose (presenting his project!)
+* November 28: 🦃 
+* December 5: LyAndra
+
 # Summer 2025
 
 Meeting at 2 PM on Fridays at Provisions!
