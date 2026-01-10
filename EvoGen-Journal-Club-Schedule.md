@@ -1,3 +1,32 @@
+# Winter 2026
+
+Meeting at 3 PM on Fridays in PAC301
+
+**THEME:** Evo-devo
+
+invite Dan Grimes? Bill Cresko? 
+
+* Jan 9: Organizational
+
+* Jan 16: Aubrey
+
+* Jan 23: Brennan
+
+* Jan 30: Clara
+
+* Feb 6: Kate
+
+* Feb 13: Noah (and maybe Nat)
+
+* Feb 20: Gabriel
+
+* Feb 27: Jose
+
+* Mar 6: Sara
+
+* Mar 13: Andy
+
+
 # Fall 2025
 
 Meeting at 3 PM on Fridays in PAC301 (Rennie's... a bust 👎 ❌ 🍺)
