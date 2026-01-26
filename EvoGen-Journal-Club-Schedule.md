@@ -10,7 +10,11 @@ invite Dan Grimes? Bill Cresko?
 
 * Jan 16: Aubrey
 
+Moczek AP, Rose DJ. Differential recruitment of limb patterning genes during development and diversification of beetle horns. Proc Natl Acad Sci U S A. 2009 Jun 2;106(22):8992-7. doi: 10.1073/pnas.0809668106. Epub 2009 May 18. PMID: 19451631; PMCID: PMC2690047.
+
 * Jan 23: Brennan
+
+Formery, L., Peluso, P., Kohnle, I. et al. Molecular evidence of anteroposterior patterning in adult echinoderms. Nature 623, 555–561 (2023). https://doi.org/10.1038/s41586-023-06669-2
 
 * Jan 30: Clara
 
