@@ -18,6 +18,8 @@ Formery, L., Peluso, P., Kohnle, I. et al. Molecular evidence of anteroposterior
 
 * Jan 30: Clara
 
+Oftedal, O.T., Dhouailly, D. Evo-Devo of the Mammary Gland. J Mammary Gland Biol Neoplasia 18, 105–120 (2013). https://doi.org/10.1007/s10911-013-9290-8
+
 * Feb 6: Kate
 
 * Feb 13: Noah (and maybe Nat)
