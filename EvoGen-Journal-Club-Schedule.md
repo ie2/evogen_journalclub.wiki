@@ -22,13 +22,23 @@ Oftedal, O.T., Dhouailly, D. Evo-Devo of the Mammary Gland. J Mammary Gland Biol
 
 * Feb 6: Kate
 
+Silva CS, Puranik S, Round A, Brennich M, Jourdain A, Parcy F, Hugouvieux V, Zubieta C. Evolution of the Plant Reproduction Master Regulators LFY and the MADS Transcription Factors: The Role of Protein Structure in the Evolutionary Development of the Flower. Front Plant Sci. 2016 Jan 6;6:1193. doi: 10.3389/fpls.2015.01193. PMID: 26779227; PMCID: PMC4701952.
+
 * Feb 13: Noah (and maybe Nat)
 
-* Feb 20: Gabriel
+Matsuo L, Novák Vanclová AMG, Pomiankowski A, Lane N, Dacks JB. Eukaryotic Recombinases Duplicated After Divergence From Known Asgard Archaeal RadA: Implications for the Evolution of Sex During Eukaryogenesis. Genome Biol Evol. 2025 Nov 28;17(12):evaf240. doi: 10.1093/gbe/evaf240. PMID: 41428662; PMCID: PMC12722695.
+
+* Feb 20: ~~Gabriel~~ everyone!
+
+McLean, C., Reno, P., Pollen, A. et al. Human-specific loss of regulatory DNA and the evolution of human-specific traits. Nature 471, 216–219 (2011). https://doi.org/10.1038/nature09774
 
 * Feb 27: Jose
 
+Sardar AJ, Oates ME, Fang H, Forrest AR, Kawaji H; FANTOM Consortium; Gough J, Rackham OJ. The evolution of human cells in terms of protein innovation. Mol Biol Evol. 2014 Jun;31(6):1364-74. doi: 10.1093/molbev/mst139. Epub 2014 Apr 1. PMID: 24692656; PMCID: PMC4032124.
+
 * Mar 6: Sara
+
+Pastuzyn, E. D., Day, C. E., Kearns, R. B., Kyrke-Smith, M., Taibi, A. V., McCormick, J., … Shepherd, J. D. (2018). The Neuronal Gene Arc Encodes a Repurposed Retrotransposon Gag Protein that Mediates Intercellular RNA Transfer. Cell, 172(1), 275-288.e18. doi:10.1016/j.cell.2017.12.024
 
 * Mar 13: Andy
 
@@ -649,3 +659,4 @@ Discussion Paper: Narwhal Genome Reveals Long-Term Low Genetic Diversity despite
 
 
 **December 4: NIH RCR Module**
+***
