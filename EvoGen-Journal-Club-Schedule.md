@@ -66,7 +66,7 @@ Sardar AJ, Oates ME, Fang H, Forrest AR, Kawaji H; FANTOM Consortium; Gough J, R
 
 Pastuzyn, E. D., Day, C. E., Kearns, R. B., Kyrke-Smith, M., Taibi, A. V., McCormick, J., … Shepherd, J. D. (2018). The Neuronal Gene Arc Encodes a Repurposed Retrotransposon Gag Protein that Mediates Intercellular RNA Transfer. Cell, 172(1), 275-288.e18. doi:10.1016/j.cell.2017.12.024
 
-* Mar 13: Andy
+* Mar 13: ~~Andy~~ :beers:
 
 
 # Fall 2025
