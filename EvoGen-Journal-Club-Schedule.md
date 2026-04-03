@@ -2,7 +2,7 @@
 
 Meeting at 3 PM on Fridays in PAC301
 
-**THEME:**
+**THEME:** Evolution of infectious disease :microbe: :petri_dish: :dna:
 
 * Apr. 3: Organizational
 
