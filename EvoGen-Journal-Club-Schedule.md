@@ -6,23 +6,25 @@ Meeting at 3 PM on Fridays in PAC301
 
 * Apr. 3: Organizational
 
-* Apr. 10:
+* Apr. 10: Aubrey
 
-* Apr. 17:
+* Apr. 17: Shannon
 
-* Apr. 24:
+Apr. 23 Clara's defense :-)
 
-* May 1:
+* Apr. 24: Noah
 
-* May 8:
+* May 1: Sara
 
-* May 15:
+* May 8: Sarah
 
-* May 22:
+* May 15: Nat
 
-* May 29:
+* May 22: Hunter
 
-* Jun. 5:
+* May 29: Jose
+
+* Jun. 5: Kate (class outside)
 
 # Winter 2026
 
