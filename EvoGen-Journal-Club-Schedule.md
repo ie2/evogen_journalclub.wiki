@@ -1,3 +1,29 @@
+# Spring 2026
+
+Meeting at 3 PM on Fridays in PAC301
+
+**THEME:**
+
+* Apr. 3:
+
+* Apr. 10:
+
+* Apr. 17:
+
+* Apr. 24:
+
+* May 1:
+
+* May 8:
+
+* May 15:
+
+* May 22:
+
+* May 29:
+
+* Jun. 5:
+
 # Winter 2026
 
 Meeting at 3 PM on Fridays in PAC301
