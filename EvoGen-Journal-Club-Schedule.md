@@ -4,7 +4,7 @@ Meeting at 3 PM on Fridays in PAC301
 
 **THEME:**
 
-* Apr. 3:
+* Apr. 3: Organizational
 
 * Apr. 10:
 
