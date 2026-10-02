@@ -2,27 +2,27 @@
 
 Meeting at 3 PM on Fridays in PAC301
 
-**THEME:** ??
+**THEME:** Evolution Beyond The SNP (pangenomes/indel variation/structural variants/chromosome variation/polyploidy/etc)
 
 * Oct. 2: Organizational
 
-* Oct. 9:
+* Oct. 9: Sara
 
-* Oct. 16:
+* Oct. 16: Gabriel
 
-* Oct. 23:
+* Oct. 23: Brennan
 
-* Oct. 30:
+* Oct. 30: Kate
 
-* Nov 6:
+* Nov 6: Alex/Kristen
 
-* Nov 13:
+* Nov 13: Natalie
 
-* Nov 20:
+* Nov 20: Sarah
 
 * Nov 27: 🦃 no JC
 
-* Dec 4:
+* Dec 4: Aubrey
 
 
 
