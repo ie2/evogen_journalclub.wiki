@@ -1,3 +1,31 @@
+# Fall 2026
+
+Meeting at 3 PM on Fridays in PAC301
+
+**THEME:** ??
+
+* Oct. 2: Organizational
+
+* Oct. 9:
+
+* Oct. 16:
+
+* Oct. 23:
+
+* Oct. 30:
+
+* Nov 6:
+
+* Nov 13:
+
+* Nov 20:
+
+* Nov 27: 🦃 no JC
+
+* Dec 4:
+
+
+
 # Spring 2026
 
 Meeting at 3 PM on Fridays in PAC301
